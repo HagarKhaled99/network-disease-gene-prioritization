@@ -1,0 +1,15 @@
+disease,category,seeds_before_2019,test_from_2019,used
+Alzheimer disease,neurodegenerative,112,1059,True
+Parkinson disease,neurodegenerative,58,127,True
+amyotrophic lateral sclerosis,neurodegenerative,14,14,True
+autism spectrum disorder,neurodevelopmental/psychiatric,136,262,True
+schizophrenia,neurodevelopmental/psychiatric,252,553,True
+dyslexia,neurodevelopmental/psychiatric,0,31,False
+rheumatoid arthritis,immune,99,299,True
+Crohn disease,immune,259,89,True
+ulcerative colitis,immune,218,115,True
+type 1 diabetes mellitus,immune,90,135,True
+asthma,immune,62,428,True
+type 2 diabetes mellitus,metabolic/cardiovascular,129,1446,True
+coronary artery disorder,metabolic/cardiovascular,246,421,True
+breast cancer,cancer,0,234,False
