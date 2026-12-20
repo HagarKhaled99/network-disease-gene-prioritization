@@ -1,0 +1,8 @@
+method,n_test,AUROC,AUPRC_ratio,Recall@100,disease,category
+random,396,0.5022012048562724,1.028041333305452,0.007575757575757576,autism spectrum disorder,neurodevelopmental/psychiatric
+degree,396,0.5431746153077245,1.1093889322539972,0.007575757575757576,autism spectrum disorder,neurodevelopmental/psychiatric
+neighbors,396,0.5513758469501953,1.28616908422841,0.012626262626262626,autism spectrum disorder,neurodevelopmental/psychiatric
+rwr,396,0.587250651525278,1.4251688196760042,0.017676767676767676,autism spectrum disorder,neurodevelopmental/psychiatric
+diamond,396,0.5540527518245648,1.396111080709176,0.027777777777777776,autism spectrum disorder,neurodevelopmental/psychiatric
+hybrid,396,0.5396765664536184,1.1909949150735644,0.007575757575757576,autism spectrum disorder,neurodevelopmental/psychiatric
+embed_lr,396,0.5231269424077134,1.1603100908992077,0.015151515151515152,autism spectrum disorder,neurodevelopmental/psychiatric

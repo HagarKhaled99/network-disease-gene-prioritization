@@ -1,0 +1,8 @@
+method,n_test,AUROC,AUPRC_ratio,Recall@100,disease,category
+random,21,0.3945569631683025,0.8267430130611331,0.0,amyotrophic lateral sclerosis,neurodegenerative
+degree,21,0.4642006856468647,0.8912130507797031,0.0,amyotrophic lateral sclerosis,neurodegenerative
+neighbors,21,0.5293536920488441,1.3923771199169368,0.0,amyotrophic lateral sclerosis,neurodegenerative
+rwr,21,0.6029027121878395,1.7661584645517983,0.0,amyotrophic lateral sclerosis,neurodegenerative
+diamond,21,0.532879746930692,1.159492071389981,0.0,amyotrophic lateral sclerosis,neurodegenerative
+hybrid,21,0.5639400314831704,1.182448298066122,0.0,amyotrophic lateral sclerosis,neurodegenerative
+embed_lr,21,0.7024057837533597,2.545520852262897,0.0,amyotrophic lateral sclerosis,neurodegenerative

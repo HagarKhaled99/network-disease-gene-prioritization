@@ -1,0 +1,8 @@
+method,n_test,AUROC,AUPRC_ratio,Recall@100,disease,category
+random,667,0.4865921207433654,0.9689719517423551,0.004497751124437781,coronary artery disorder,metabolic/cardiovascular
+degree,667,0.5389720759069114,1.078102737879754,0.004497751124437781,coronary artery disorder,metabolic/cardiovascular
+neighbors,667,0.5442467265610567,1.2106389560480053,0.01199400299850075,coronary artery disorder,metabolic/cardiovascular
+rwr,667,0.5723862031087226,1.3780266907829808,0.017991004497751123,coronary artery disorder,metabolic/cardiovascular
+diamond,667,0.5377027092743516,1.1100519290877595,0.0029985007496251873,coronary artery disorder,metabolic/cardiovascular
+hybrid,667,0.540166277805896,1.1710411753480598,0.0074962518740629685,coronary artery disorder,metabolic/cardiovascular
+embed_lr,667,0.5499754234995141,1.2618921967133188,0.01199400299850075,coronary artery disorder,metabolic/cardiovascular

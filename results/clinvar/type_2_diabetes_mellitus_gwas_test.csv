@@ -1,0 +1,8 @@
+method,n_test,AUROC,AUPRC_ratio,Recall@100,disease,category
+random,1558,0.4927205389642054,0.9712892347649491,0.004492939666238768,type 2 diabetes mellitus,metabolic/cardiovascular
+degree,1558,0.5194474670530178,1.0156615659358577,0.0038510911424903724,type 2 diabetes mellitus,metabolic/cardiovascular
+neighbors,1558,0.5310800456086419,1.237693563829415,0.022464698331193838,type 2 diabetes mellitus,metabolic/cardiovascular
+rwr,1558,0.5570826999173862,1.382649764320785,0.02374839537869063,type 2 diabetes mellitus,metabolic/cardiovascular
+diamond,1558,0.5319089222466754,1.1576294811071492,0.01540436456996149,type 2 diabetes mellitus,metabolic/cardiovascular
+hybrid,1558,0.5180079880668341,1.059146181934042,0.00834403080872914,type 2 diabetes mellitus,metabolic/cardiovascular
+embed_lr,1558,0.5499943972374789,1.251672028769249,0.01668806161745828,type 2 diabetes mellitus,metabolic/cardiovascular

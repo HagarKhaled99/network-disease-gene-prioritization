@@ -1,0 +1,8 @@
+method,n_test,AUROC,AUPRC_ratio,Recall@100,disease,category
+random,802,0.49957855229195397,1.0288447395117077,0.007481296758104738,schizophrenia,neurodevelopmental/psychiatric
+degree,802,0.5243403635853292,1.040789699200721,0.004987531172069825,schizophrenia,neurodevelopmental/psychiatric
+neighbors,802,0.5332125288054088,1.2625132802745842,0.026184538653366583,schizophrenia,neurodevelopmental/psychiatric
+rwr,802,0.5604107596683894,1.3664232801950904,0.017456359102244388,schizophrenia,neurodevelopmental/psychiatric
+diamond,802,0.5469087518130609,1.3000870050448,0.022443890274314215,schizophrenia,neurodevelopmental/psychiatric
+hybrid,802,0.5270414188844321,1.1033008044407169,0.008728179551122194,schizophrenia,neurodevelopmental/psychiatric
+embed_lr,802,0.5362208362820053,1.206850550351773,0.016209476309226933,schizophrenia,neurodevelopmental/psychiatric
