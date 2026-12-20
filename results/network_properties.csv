@@ -1,0 +1,9 @@
+,this project,paper (AD)
+proteins queried,2000.0,2000.0
+proteins with >=1 edge,1831.0,1925.0
+edges,11687.0,11004.0
+largest component (nodes),1809.0,1714.0
+largest component (% of queried),90.45,89.0
+density (LCC),0.007139817138496309,0.00748
+mean degree (LCC),12.908789386401327,12.82
+seed genes in network,33.0,17.0

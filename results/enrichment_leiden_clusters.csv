@@ -1,0 +1,481 @@
+category,term,number_of_genes,number_of_genes_in_background,ncbiTaxonId,inputGenes,preferredNames,p_value,fdr,description,cluster
+KEGG,hsa05131,9,120,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'UBC', 'AKT1', 'PLCG2', 'ACTB']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'UBC', 'AKT1', 'PLCG2', 'ACTB']",5.43e-07,9.04e-05,Shigellosis,C1
+KEGG,hsa04919,7,56,9606,"['TP53', 'GSK3B', 'SRC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['TP53', 'GSK3B', 'SRC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",4.55e-07,9.04e-05,Thyroid hormone signaling pathway,C1
+Component,GO:0031252,9,101,9606,"['EGFR', 'MAPT', 'SRC', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['EGFR', 'MAPT', 'SRC', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",1.19e-07,0.00011,Cell leading edge,C1
+Function,GO:0019900,12,232,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'UNC5C', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'UNC5C', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",1.39e-07,0.00022,Kinase binding,C1
+KEGG,hsa05225,7,69,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",1.97e-06,0.00022,Hepatocellular carcinoma,C1
+Function,GO:0048156,6,32,9606,"['PPP5C', 'STUB1', 'GSK3A', 'GSK3B', 'CDK5', 'ACTB']","['PPP5C', 'STUB1', 'GSK3A', 'GSK3B', 'CDK5', 'ACTB']",3e-07,0.00024,Tau protein binding,C1
+KEGG,hsa05167,8,109,9606,"['TP53', 'GSK3B', 'SRC', 'IL6', 'UBC', 'AKT1', 'PLCG2', 'CTNNB1']","['TP53', 'GSK3B', 'SRC', 'IL6', 'UBC', 'AKT1', 'PLCG2', 'CTNNB1']",3.56e-06,0.0003,Kaposi sarcoma-associated herpesvirus infection,C1
+KEGG,hsa01521,6,52,9606,"['EGFR', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'PLCG2']","['EGFR', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'PLCG2']",6e-06,0.00033,EGFR tyrosine kinase inhibitor resistance,C1
+KEGG,hsa05213,5,29,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",5.48e-06,0.00033,Endometrial cancer,C1
+RCTM,HSA-1257604,9,110,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'UBC', 'AKT1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'UBC', 'AKT1']",2.53e-07,0.00048,PIP3 activates AKT signaling,C1
+KEGG,hsa04510,6,61,9606,"['EGFR', 'GSK3B', 'SRC', 'AKT1', 'ACTB', 'CTNNB1']","['EGFR', 'GSK3B', 'SRC', 'AKT1', 'ACTB', 'CTNNB1']",1.55e-05,0.00065,Focal adhesion,C1
+KEGG,hsa05215,6,61,9606,"['TP53', 'EGFR', 'GSK3B', 'INS', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'INS', 'AKT1', 'CTNNB1']",1.55e-05,0.00065,Prostate cancer,C1
+Function,GO:0008092,10,178,9606,"['PPP5C', 'STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'DBN1', 'UNC5C', 'CDK5', 'ACTB']","['PPP5C', 'STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'DBN1', 'UNC5C', 'CDK5', 'ACTB']",1.45e-06,0.00078,Cytoskeletal protein binding,C1
+WikiPathways,WP5475,7,65,9606,"['TP53', 'EGFR', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'CTNNB1']",1.3e-06,0.0011,Hallmark of cancer sustaining proliferative signaling,C1
+WikiPathways,WP5426,7,80,9606,"['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'AKT1', 'CTNNB1']",5.47e-06,0.0012,HDAC6 interactions in the central nervous system,C1
+WikiPathways,WP673,6,49,9606,"['TP53', 'EGFR', 'GSK3B', 'SRC', 'AKT1', 'PLCG2']","['TP53', 'EGFR', 'GSK3B', 'SRC', 'AKT1', 'PLCG2']",4.2e-06,0.0012,ErbB signaling,C1
+WikiPathways,WP138,6,47,9606,"['STUB1', 'EGFR', 'GSK3B', 'SRC', 'AKT1', 'CTNNB1']","['STUB1', 'EGFR', 'GSK3B', 'SRC', 'AKT1', 'CTNNB1']",3.26e-06,0.0012,Androgen receptor signaling,C1
+WikiPathways,WP4155,5,33,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",1.07e-05,0.0013,Endometrial cancer,C1
+RCTM,HSA-1227986,5,25,9606,"['STUB1', 'EGFR', 'SRC', 'UBC', 'AKT1']","['STUB1', 'EGFR', 'SRC', 'UBC', 'AKT1']",2.51e-06,0.0013,Signaling by ERBB2,C1
+WikiPathways,WP4806,6,54,9606,"['EGFR', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'PLCG2']","['EGFR', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'PLCG2']",7.53e-06,0.0013,EGFR tyrosine kinase inhibitor resistance,C1
+WikiPathways,WP5158,6,56,9606,"['GSK3A', 'EGFR', 'GSK3B', 'IL6', 'AKT1', 'CTNNB1']","['GSK3A', 'EGFR', 'GSK3B', 'IL6', 'AKT1', 'CTNNB1']",9.36e-06,0.0013,Urotensin II mediated signaling,C1
+RCTM,HSA-74160,12,301,9606,"['STUB1', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'UBC', 'AKT1', 'ACTB', 'CTNNB1']","['STUB1', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'UBC', 'AKT1', 'ACTB', 'CTNNB1']",2.65e-06,0.0013,Gene expression (Transcription),C1
+WikiPathways,WP3680,5,35,9606,"['EGFR', 'GSK3B', 'SRC', 'AKT1', 'CTNNB1']","['EGFR', 'GSK3B', 'SRC', 'AKT1', 'CTNNB1']",1.44e-05,0.0014,Physico chemical features and toxicity associated pathways,C1
+WikiPathways,WP306,6,60,9606,"['EGFR', 'GSK3B', 'SRC', 'AKT1', 'ACTB', 'CTNNB1']","['EGFR', 'GSK3B', 'SRC', 'AKT1', 'ACTB', 'CTNNB1']",1.41e-05,0.0014,Focal adhesion,C1
+WikiPathways,WP2363,3,6,9606,"['TP53', 'EGFR', 'CTNNB1']","['TP53', 'EGFR', 'CTNNB1']",1.63e-05,0.0014,Gastric cancer network 2,C1
+Function,GO:0019899,15,539,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'UNC5C', 'UBC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'UNC5C', 'UBC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",3.53e-06,0.0014,Enzyme binding,C1
+Component,GO:0030877,3,4,9606,"['GSK3A', 'GSK3B', 'CTNNB1']","['GSK3A', 'GSK3B', 'CTNNB1']",3.29e-06,0.0015,Beta-catenin destruction complex,C1
+KEGG,hsa05205,7,108,9606,"['TP53', 'EGFR', 'SRC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'SRC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",4.11e-05,0.0015,Proteoglycans in cancer,C1
+RCTM,HSA-212436,11,271,9606,"['STUB1', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'UBC', 'AKT1', 'CTNNB1']","['STUB1', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'UBC', 'AKT1', 'CTNNB1']",8.43e-06,0.0017,Generic Transcription Pathway,C1
+Process,GO:0019941,7,61,9606,"['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'UBC', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'UBC', 'AKT1', 'CTNNB1']",8.34e-07,0.0017,Modification-dependent protein catabolic process,C1
+Process,GO:1901701,14,403,9606,"['PPP5C', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['PPP5C', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",7.7e-07,0.0017,Cellular response to oxygen-containing compound,C1
+Process,GO:0070874,3,3,9606,"['GSK3A', 'GSK3B', 'INS']","['GSK3A', 'GSK3B', 'INS']",8.28e-07,0.0017,Negative regulation of glycogen metabolic process,C1
+RCTM,HSA-9764561,4,14,9606,"['SRC', 'UBC', 'ACTB', 'CTNNB1']","['SRC', 'UBC', 'ACTB', 'CTNNB1']",6.47e-06,0.0017,Regulation of CDH1 Function,C1
+RCTM,HSA-8876493,3,5,9606,"['SRC', 'UBC', 'CTNNB1']","['SRC', 'UBC', 'CTNNB1']",8.18e-06,0.0017,InlA-mediated entry of Listeria monocytogenes into host cells,C1
+RCTM,HSA-8863795,4,14,9606,"['STUB1', 'EGFR', 'UBC', 'AKT1']","['STUB1', 'EGFR', 'UBC', 'AKT1']",6.47e-06,0.0017,Downregulation of ERBB2 signaling,C1
+KEGG,hsa04012,5,45,9606,"['EGFR', 'GSK3B', 'SRC', 'AKT1', 'PLCG2']","['EGFR', 'GSK3B', 'SRC', 'AKT1', 'PLCG2']",5.12e-05,0.0017,ErbB signaling pathway,C1
+RCTM,HSA-162582,16,656,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'DBN1', 'INS', 'IL6', 'CDK5', 'UBC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'DBN1', 'INS', 'IL6', 'CDK5', 'UBC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",5.37e-06,0.0017,Signal Transduction,C1
+KEGG,hsa05163,7,114,9606,"['TP53', 'EGFR', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'CTNNB1']",5.86e-05,0.0018,Human cytomegalovirus infection,C1
+WikiPathways,WP5087,9,188,9606,"['TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'AKT1', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'AKT1', 'ACTB', 'CTNNB1']",2.49e-05,0.002,Pleural mesothelioma,C1
+Function,GO:0019901,10,208,9606,"['PPP5C', 'GSK3A', 'TP53', 'GSK3B', 'MAPT', 'UNC5C', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['PPP5C', 'GSK3A', 'TP53', 'GSK3B', 'MAPT', 'UNC5C', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",6.27e-06,0.002,Protein kinase binding,C1
+Process,GO:0043067,15,506,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",1.45e-06,0.0023,Regulation of programmed cell death,C1
+KEGG,hsa05210,5,52,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",0.0001,0.0029,Colorectal cancer,C1
+RCTM,HSA-5663202,9,183,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'UBC', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'UBC', 'AKT1', 'ACTB', 'CTNNB1']",1.99e-05,0.0034,Diseases of signal transduction by growth factor receptors and second messengers,C1
+WikiPathways,WP5353,6,74,9606,"['TP53', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'CTNNB1']","['TP53', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'CTNNB1']",4.81e-05,0.0035,Macrophage stimulating protein MSP signaling,C1
+Process,GO:0005979,4,12,9606,"['GSK3A', 'GSK3B', 'INS', 'AKT1']","['GSK3A', 'GSK3B', 'INS', 'AKT1']",3.24e-06,0.0037,Regulation of glycogen biosynthetic process,C1
+Process,GO:0038127,5,27,9606,"['STUB1', 'EGFR', 'SRC', 'AKT1', 'CTNNB1']","['STUB1', 'EGFR', 'SRC', 'AKT1', 'CTNNB1']",3.77e-06,0.0037,ERBB signaling pathway,C1
+Process,GO:0070887,16,645,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",4.15e-06,0.0037,Cellular response to chemical stimulus,C1
+RCTM,HSA-9694635,3,7,9606,"['GSK3A', 'GSK3B', 'UBC']","['GSK3A', 'GSK3B', 'UBC']",2.83e-05,0.0038,Translation of Structural Proteins,C1
+RCTM,HSA-9683701,3,7,9606,"['GSK3A', 'GSK3B', 'UBC']","['GSK3A', 'GSK3B', 'UBC']",2.83e-05,0.0038,Translation of Structural Proteins,C1
+RCTM,HSA-8878166,5,42,9606,"['STUB1', 'GSK3B', 'SRC', 'UBC', 'AKT1']","['STUB1', 'GSK3B', 'SRC', 'UBC', 'AKT1']",3.63e-05,0.0043,Transcriptional regulation by RUNX2,C1
+RCTM,HSA-5663205,10,251,9606,"['GSK3A', 'EGFR', 'GSK3B', 'SRC', 'IL6', 'UBC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['GSK3A', 'EGFR', 'GSK3B', 'SRC', 'IL6', 'UBC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",3.51e-05,0.0043,Infectious disease,C1
+Process,GO:0031396,6,56,9606,"['STUB1', 'GSK3A', 'GSK3B', 'CDK5', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'GSK3B', 'CDK5', 'AKT1', 'CTNNB1']",9.36e-06,0.0044,Regulation of protein ubiquitination,C1
+Process,GO:0032880,11,278,9606,"['GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",1.09e-05,0.0044,Regulation of protein localization,C1
+Process,GO:0051052,7,80,9606,"['TP53', 'EGFR', 'SRC', 'IL6', 'AKT1', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'SRC', 'IL6', 'AKT1', 'ACTB', 'CTNNB1']",5.47e-06,0.0044,Regulation of DNA metabolic process,C1
+Process,GO:0043467,6,56,9606,"['GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'AKT1']","['GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'AKT1']",9.36e-06,0.0044,Regulation of generation of precursor metabolites and energy,C1
+Process,GO:0001558,8,124,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'INS', 'CDK5', 'AKT1']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'INS', 'CDK5', 'AKT1']",9.55e-06,0.0044,Regulation of cell growth,C1
+Process,GO:0006511,6,57,9606,"['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",1.04e-05,0.0044,Ubiquitin-dependent protein catabolic process,C1
+Process,GO:0010564,8,125,9606,"['TP53', 'EGFR', 'INS', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'INS', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",1.01e-05,0.0044,Regulation of cell cycle process,C1
+WikiPathways,WP2261,5,48,9606,"['TP53', 'EGFR', 'SRC', 'AKT1', 'PLCG2']","['TP53', 'EGFR', 'SRC', 'AKT1', 'PLCG2']",7.04e-05,0.0044,Glioblastoma signaling,C1
+WikiPathways,WP3303,5,48,9606,"['TP53', 'EGFR', 'SRC', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'SRC', 'AKT1', 'CTNNB1']",7.04e-05,0.0044,RAC1 PAK1 p38 MMP2 pathway,C1
+Process,GO:0160213,3,5,9606,"['GSK3A', 'GSK3B', 'AKT1']","['GSK3A', 'GSK3B', 'AKT1']",8.18e-06,0.0044,Beta-arrestin-dependent dopamine receptor signaling pathway,C1
+Process,GO:0042981,14,489,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",9.56e-06,0.0044,Regulation of apoptotic process,C1
+KEGG,hsa04360,5,58,9606,"['GSK3B', 'SRC', 'UNC5C', 'CDK5', 'PLCG2']","['GSK3B', 'SRC', 'UNC5C', 'CDK5', 'PLCG2']",0.00018,0.0045,Axon guidance,C1
+Process,GO:0060284,11,281,9606,"['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",1.21e-05,0.0046,Regulation of cell development,C1
+KEGG,hsa04015,6,95,9606,"['EGFR', 'SRC', 'INS', 'AKT1', 'ACTB', 'CTNNB1']","['EGFR', 'SRC', 'INS', 'AKT1', 'ACTB', 'CTNNB1']",0.0002,0.0047,Rap1 signaling pathway,C1
+KEGG,hsa04520,4,33,9606,"['EGFR', 'SRC', 'ACTB', 'CTNNB1']","['EGFR', 'SRC', 'ACTB', 'CTNNB1']",0.00023,0.0052,Adherens junction,C1
+Process,GO:0033044,5,35,9606,"['TP53', 'MAPT', 'SRC', 'ACTB', 'CTNNB1']","['TP53', 'MAPT', 'SRC', 'ACTB', 'CTNNB1']",1.44e-05,0.0053,Regulation of chromosome organization,C1
+Process,GO:0033138,3,6,9606,"['EGFR', 'IL6', 'AKT1']","['EGFR', 'IL6', 'AKT1']",1.63e-05,0.0054,Positive regulation of peptidyl-serine phosphorylation,C1
+Process,GO:2000074,3,6,9606,"['GSK3A', 'GSK3B', 'AKT1']","['GSK3A', 'GSK3B', 'AKT1']",1.63e-05,0.0054,Regulation of type B pancreatic cell development,C1
+WikiPathways,WP4534,3,10,9606,"['SRC', 'ACTB', 'CTNNB1']","['SRC', 'ACTB', 'CTNNB1']",9.52e-05,0.0055,Mechanoregulation and pathology of YAP TAZ via Hippo and non Hippo mechanisms,C1
+Process,GO:0051128,15,606,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",1.8e-05,0.0057,Regulation of cellular component organization,C1
+Process,GO:1903076,5,38,9606,"['EGFR', 'INS', 'CDK5', 'AKT1', 'ACTB']","['EGFR', 'INS', 'CDK5', 'AKT1', 'ACTB']",2.19e-05,0.0058,Regulation of protein localization to plasma membrane,C1
+WikiPathways,WP2380,6,89,9606,"['GSK3B', 'MAPT', 'SRC', 'CDK5', 'AKT1', 'CTNNB1']","['GSK3B', 'MAPT', 'SRC', 'CDK5', 'AKT1', 'CTNNB1']",0.00014,0.0058,Brain derived neurotrophic factor BDNF signaling,C1
+WikiPathways,WP3873,3,11,9606,"['TP53', 'EGFR', 'AKT1']","['TP53', 'EGFR', 'AKT1']",0.00013,0.0058,RIOK1 and RIOK2 in EGFR and PI3K mediated tumorigenesis,C1
+WikiPathways,WP3286,4,29,9606,"['TP53', 'GSK3B', 'MAPT', 'AKT1']","['TP53', 'GSK3B', 'MAPT', 'AKT1']",0.00014,0.0058,Copper homeostasis,C1
+WikiPathways,WP363,4,28,9606,"['GSK3A', 'GSK3B', 'AKT1', 'CTNNB1']","['GSK3A', 'GSK3B', 'AKT1', 'CTNNB1']",0.00012,0.0058,Wnt signaling NetPath,C1
+Process,GO:1902806,5,38,9606,"['TP53', 'EGFR', 'AKT1', 'PLCG2', 'ACTB']","['TP53', 'EGFR', 'AKT1', 'PLCG2', 'ACTB']",2.19e-05,0.0058,Regulation of cell cycle G1/S phase transition,C1
+WikiPathways,WP127,4,28,9606,"['GSK3A', 'GSK3B', 'MAPT', 'AKT1']","['GSK3A', 'GSK3B', 'MAPT', 'AKT1']",0.00012,0.0058,IL5 signaling,C1
+WikiPathways,WP2034,5,53,9606,"['GSK3A', 'GSK3B', 'SRC', 'AKT1', 'PLCG2']","['GSK3A', 'GSK3B', 'SRC', 'AKT1', 'PLCG2']",0.00011,0.0058,Leptin signaling,C1
+WikiPathways,WP4298,5,57,9606,"['GSK3B', 'SRC', 'IL6', 'AKT1', 'ACTB']","['GSK3B', 'SRC', 'IL6', 'AKT1', 'ACTB']",0.00016,0.006,Acute viral myocarditis,C1
+WikiPathways,WP3872,3,12,9606,"['GSK3A', 'GSK3B', 'AKT1']","['GSK3A', 'GSK3B', 'AKT1']",0.00017,0.006,Apoptosis regulation by parathyroid hormone related protein,C1
+WikiPathways,WP2038,4,30,9606,"['GSK3B', 'MAPT', 'SRC', 'AKT1']","['GSK3B', 'MAPT', 'SRC', 'AKT1']",0.00016,0.006,Microtubule cytoskeleton regulation,C1
+WikiPathways,WP3658,3,12,9606,"['GSK3B', 'AKT1', 'CTNNB1']","['GSK3B', 'AKT1', 'CTNNB1']",0.00017,0.006,Wnt beta catenin signaling in leukemia,C1
+WikiPathways,WP1984,5,59,9606,"['GSK3A', 'TP53', 'EGFR', 'AKT1', 'CTNNB1']","['GSK3A', 'TP53', 'EGFR', 'AKT1', 'CTNNB1']",0.00019,0.0064,Integrated breast cancer pathway,C1
+Process,GO:0043161,5,39,9606,"['STUB1', 'GSK3A', 'GSK3B', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'GSK3B', 'AKT1', 'CTNNB1']",2.5e-05,0.0065,Proteasome-mediated ubiquitin-dependent protein catabolic process,C1
+Process,GO:1901987,6,67,9606,"['TP53', 'EGFR', 'CDK5', 'AKT1', 'PLCG2', 'ACTB']","['TP53', 'EGFR', 'CDK5', 'AKT1', 'PLCG2', 'ACTB']",2.7e-05,0.0067,Regulation of cell cycle phase transition,C1
+Process,GO:0006109,6,68,9606,"['GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'AKT1']","['GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'AKT1']",2.94e-05,0.0067,Regulation of carbohydrate metabolic process,C1
+Process,GO:1901698,12,376,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",3.04e-05,0.0067,Response to nitrogen compound,C1
+RCTM,HSA-9006934,9,210,9606,"['STUB1', 'EGFR', 'SRC', 'INS', 'CDK5', 'UBC', 'AKT1', 'ACTB', 'CTNNB1']","['STUB1', 'EGFR', 'SRC', 'INS', 'CDK5', 'UBC', 'AKT1', 'ACTB', 'CTNNB1']",6.17e-05,0.0069,Signaling by Receptor Tyrosine Kinases,C1
+Process,GO:0009894,11,311,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1']",3.34e-05,0.0072,Regulation of catabolic process,C1
+RCTM,HSA-1266738,11,335,9606,"['TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'UNC5C', 'CDK5', 'UBC', 'AKT1', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'UNC5C', 'CDK5', 'UBC', 'AKT1', 'ACTB', 'CTNNB1']",6.93e-05,0.0073,Developmental Biology,C1
+Process,GO:0043525,5,42,9606,"['GSK3A', 'TP53', 'GSK3B', 'CDK5', 'CTNNB1']","['GSK3A', 'TP53', 'GSK3B', 'CDK5', 'CTNNB1']",3.63e-05,0.0076,Positive regulation of neuron apoptotic process,C1
+Process,GO:0007167,9,198,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'AKT1', 'CTNNB1']",3.81e-05,0.0078,Enzyme-linked receptor protein signaling pathway,C1
+WikiPathways,WP2059,7,144,9606,"['GSK3B', 'MAPT', 'INS', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']","['GSK3B', 'MAPT', 'INS', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']",0.00026,0.0079,Alzheimer 39 s disease and miRNA effects,C1
+WikiPathways,WP2571,4,34,9606,"['GSK3B', 'SRC', 'PLCG2', 'CTNNB1']","['GSK3B', 'SRC', 'PLCG2', 'CTNNB1']",0.00026,0.0079,Polycystic kidney disease pathway,C1
+WikiPathways,WP5124,7,144,9606,"['GSK3B', 'MAPT', 'INS', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']","['GSK3B', 'MAPT', 'INS', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']",0.00026,0.0079,Alzheimer 39 s disease,C1
+KEGG,hsa04066,5,72,9606,"['EGFR', 'INS', 'IL6', 'AKT1', 'PLCG2']","['EGFR', 'INS', 'IL6', 'AKT1', 'PLCG2']",0.0005,0.0084,HIF-1 signaling pathway,C1
+KEGG,hsa05223,4,38,9606,"['TP53', 'EGFR', 'AKT1', 'PLCG2']","['TP53', 'EGFR', 'AKT1', 'PLCG2']",0.00041,0.0084,Non-small cell lung cancer,C1
+KEGG,hsa05135,5,73,9606,"['GSK3B', 'SRC', 'IL6', 'AKT1', 'ACTB']","['GSK3B', 'SRC', 'IL6', 'AKT1', 'ACTB']",0.00053,0.0084,Yersinia infection,C1
+KEGG,hsa05217,3,17,9606,"['TP53', 'GSK3B', 'CTNNB1']","['TP53', 'GSK3B', 'CTNNB1']",0.00052,0.0084,Basal cell carcinoma,C1
+KEGG,hsa04810,5,70,9606,"['EGFR', 'SRC', 'INS', 'AKT1', 'ACTB']","['EGFR', 'SRC', 'INS', 'AKT1', 'ACTB']",0.00044,0.0084,Regulation of actin cytoskeleton,C1
+KEGG,hsa05226,5,72,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",0.0005,0.0084,Gastric cancer,C1
+Process,GO:0007169,8,151,9606,"['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'SRC', 'INS', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'SRC', 'INS', 'AKT1', 'CTNNB1']",4.18e-05,0.0084,Cell surface receptor protein tyrosine kinase signaling pathway,C1
+KEGG,hsa05224,5,74,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",0.00056,0.0086,Breast cancer,C1
+KEGG,hsa04917,4,42,9606,"['GSK3B', 'SRC', 'INS', 'AKT1']","['GSK3B', 'SRC', 'INS', 'AKT1']",0.00061,0.0088,Prolactin signaling pathway,C1
+RCTM,HSA-8948751,3,10,9606,"['STUB1', 'UBC', 'AKT1']","['STUB1', 'UBC', 'AKT1']",9.52e-05,0.009,Regulation of PTEN stability and activity,C1
+RCTM,HSA-5357801,6,85,9606,"['STUB1', 'TP53', 'MAPT', 'UBC', 'AKT1', 'CTNNB1']","['STUB1', 'TP53', 'MAPT', 'UBC', 'AKT1', 'CTNNB1']",0.00011,0.0096,Programmed Cell Death,C1
+Process,GO:0045912,4,23,9606,"['GSK3A', 'TP53', 'GSK3B', 'INS']","['GSK3A', 'TP53', 'GSK3B', 'INS']",5.41e-05,0.0106,Negative regulation of carbohydrate metabolic process,C1
+RCTM,HSA-198323,3,11,9606,"['GSK3A', 'GSK3B', 'AKT1']","['GSK3A', 'GSK3B', 'AKT1']",0.00013,0.0112,AKT phosphorylates targets in the cytosol,C1
+WikiPathways,WP5144,4,38,9606,"['GSK3A', 'EGFR', 'SRC', 'AKT1']","['GSK3A', 'EGFR', 'SRC', 'AKT1']",0.00041,0.0115,NRP1 triggered signaling in pancreatic cancer ,C1
+WikiPathways,WP4255,4,38,9606,"['TP53', 'EGFR', 'AKT1', 'PLCG2']","['TP53', 'EGFR', 'AKT1', 'PLCG2']",0.00041,0.0115,Non small cell lung cancer,C1
+RCTM,HSA-6807070,4,29,9606,"['STUB1', 'TP53', 'UBC', 'AKT1']","['STUB1', 'TP53', 'UBC', 'AKT1']",0.00014,0.0115,PTEN Regulation,C1
+KEGG,hsa05160,5,82,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",0.00091,0.0117,Hepatitis C,C1
+KEGG,hsa04062,5,82,9606,"['GSK3A', 'GSK3B', 'SRC', 'AKT1', 'PLCG2']","['GSK3A', 'GSK3B', 'SRC', 'AKT1', 'PLCG2']",0.00091,0.0117,Chemokine signaling pathway,C1
+KEGG,hsa05214,4,46,9606,"['TP53', 'EGFR', 'AKT1', 'PLCG2']","['TP53', 'EGFR', 'AKT1', 'PLCG2']",0.00086,0.0117,Glioma,C1
+KEGG,hsa04932,5,83,9606,"['GSK3A', 'GSK3B', 'INS', 'IL6', 'AKT1']","['GSK3A', 'GSK3B', 'INS', 'IL6', 'AKT1']",0.00096,0.0119,Non-alcoholic fatty liver disease,C1
+KEGG,hsa04611,4,48,9606,"['SRC', 'AKT1', 'PLCG2', 'ACTB']","['SRC', 'AKT1', 'PLCG2', 'ACTB']",0.001,0.0121,Platelet activation,C1
+Process,GO:0007173,4,24,9606,"['EGFR', 'SRC', 'AKT1', 'CTNNB1']","['EGFR', 'SRC', 'AKT1', 'CTNNB1']",6.45e-05,0.0123,Epidermal growth factor receptor signaling pathway,C1
+RCTM,HSA-5684996,6,93,9606,"['PPP5C', 'EGFR', 'SRC', 'IL6', 'UBC', 'ACTB']","['PPP5C', 'EGFR', 'SRC', 'IL6', 'UBC', 'ACTB']",0.00018,0.0124,MAPK1/MAPK3 signaling,C1
+RCTM,HSA-5633007,4,31,9606,"['TP53', 'CDK5', 'UBC', 'AKT1']","['TP53', 'CDK5', 'UBC', 'AKT1']",0.00018,0.0124,Regulation of TP53 Activity,C1
+RCTM,HSA-8878159,4,30,9606,"['TP53', 'SRC', 'UBC', 'CTNNB1']","['TP53', 'SRC', 'UBC', 'CTNNB1']",0.00016,0.0124,Transcriptional regulation by RUNX3,C1
+RCTM,HSA-8853884,3,12,9606,"['TP53', 'IL6', 'CTNNB1']","['TP53', 'IL6', 'CTNNB1']",0.00017,0.0124,Transcriptional Regulation by VENTX,C1
+RCTM,HSA-9766229,3,12,9606,"['SRC', 'UBC', 'CTNNB1']","['SRC', 'UBC', 'CTNNB1']",0.00017,0.0124,Degradation of CDH1,C1
+Process,GO:0043069,11,335,9606,"['PPP5C', 'STUB1', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'AKT1', 'PLCG2', 'CTNNB1']","['PPP5C', 'STUB1', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'AKT1', 'PLCG2', 'CTNNB1']",6.93e-05,0.0126,Negative regulation of programmed cell death,C1
+KEGG,hsa05010,7,182,9606,"['GSK3B', 'MAPT', 'INS', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']","['GSK3B', 'MAPT', 'INS', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']",0.0011,0.013,Alzheimer disease,C1
+WikiPathways,WP4746,4,40,9606,"['TP53', 'GSK3B', 'SRC', 'CTNNB1']","['TP53', 'GSK3B', 'SRC', 'CTNNB1']",0.0005,0.0136,Thyroid hormones production and peripheral downstream signaling effects,C1
+WikiPathways,WP4483,3,17,9606,"['EGFR', 'SRC', 'AKT1']","['EGFR', 'SRC', 'AKT1']",0.00052,0.0136,Relationship between inflammation COX 2 and EGFR,C1
+WikiPathways,WP615,5,73,9606,"['TP53', 'GSK3B', 'SRC', 'INS', 'IL6']","['TP53', 'GSK3B', 'SRC', 'INS', 'IL6']",0.00053,0.0136,Senescence and autophagy in cancer,C1
+Process,GO:0051130,11,346,9606,"['STUB1', 'GSK3A', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'PLCG2', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'PLCG2', 'CTNNB1']",9.48e-05,0.014,Positive regulation of cellular component organization,C1
+Process,GO:0045719,2,2,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",9.36e-05,0.014,Negative regulation of glycogen biosynthetic process,C1
+Process,GO:0031399,8,165,9606,"['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']",8.02e-05,0.014,Regulation of protein modification process,C1
+Process,GO:0031334,6,81,9606,"['STUB1', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'PLCG2']","['STUB1', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'PLCG2']",8.08e-05,0.014,Positive regulation of protein-containing complex assembly,C1
+Process,GO:0010821,5,51,9606,"['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'AKT1']","['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'AKT1']",9.48e-05,0.014,Regulation of mitochondrion organization,C1
+Process,GO:0009057,8,168,9606,"['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'CDK5', 'UBC', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'CDK5', 'UBC', 'AKT1', 'CTNNB1']",9.14e-05,0.014,Macromolecule catabolic process,C1
+Process,GO:2000466,2,2,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",9.36e-05,0.014,Negative regulation of glycogen (starch) synthase activity,C1
+Process,GO:2000077,2,2,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",9.36e-05,0.014,Negative regulation of type B pancreatic cell development,C1
+KEGG,hsa05418,5,88,9606,"['TP53', 'SRC', 'AKT1', 'ACTB', 'CTNNB1']","['TP53', 'SRC', 'AKT1', 'ACTB', 'CTNNB1']",0.0013,0.014,Fluid shear stress and atherosclerosis,C1
+RCTM,HSA-195253,3,13,9606,"['GSK3B', 'UBC', 'CTNNB1']","['GSK3B', 'UBC', 'CTNNB1']",0.00022,0.0146,Degradation of beta-catenin by the destruction complex,C1
+Process,GO:0009968,11,348,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'AKT1', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'AKT1', 'CTNNB1']",0.0001,0.0146,Negative regulation of signal transduction,C1
+Process,GO:0008286,4,27,9606,"['GSK3A', 'GSK3B', 'INS', 'AKT1']","['GSK3A', 'GSK3B', 'INS', 'AKT1']",0.0001,0.0149,Insulin receptor signaling pathway,C1
+KEGG,hsa05219,3,24,9606,"['TP53', 'EGFR', 'SRC']","['TP53', 'EGFR', 'SRC']",0.0015,0.015,Bladder cancer,C1
+KEGG,hsa05100,3,24,9606,"['SRC', 'ACTB', 'CTNNB1']","['SRC', 'ACTB', 'CTNNB1']",0.0015,0.015,Bacterial invasion of epithelial cells,C1
+KEGG,hsa04931,4,53,9606,"['GSK3B', 'INS', 'IL6', 'AKT1']","['GSK3B', 'INS', 'IL6', 'AKT1']",0.0015,0.015,Insulin resistance,C1
+RCTM,HSA-422475,7,142,9606,"['EGFR', 'GSK3B', 'SRC', 'UNC5C', 'CDK5', 'UBC', 'ACTB']","['EGFR', 'GSK3B', 'SRC', 'UNC5C', 'CDK5', 'UBC', 'ACTB']",0.00024,0.0153,Axon guidance,C1
+Component,GO:0030027,5,45,9606,"['UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",5.12e-05,0.0156,Lamellipodium,C1
+Process,GO:0005975,6,86,9606,"['GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'AKT1']","['GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'AKT1']",0.00011,0.0157,Carbohydrate metabolic process,C1
+Process,GO:0030162,7,126,9606,"['STUB1', 'GSK3A', 'TP53', 'GSK3B', 'SRC', 'CDK5', 'AKT1']","['STUB1', 'GSK3A', 'TP53', 'GSK3B', 'SRC', 'CDK5', 'AKT1']",0.00011,0.0157,Regulation of proteolysis,C1
+WikiPathways,WP4262,5,76,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",0.00064,0.0159,Breast cancer pathway,C1
+KEGG,hsa04010,6,140,9606,"['PPP5C', 'TP53', 'EGFR', 'MAPT', 'INS', 'AKT1']","['PPP5C', 'TP53', 'EGFR', 'MAPT', 'INS', 'AKT1']",0.0016,0.0161,MAPK signaling pathway,C1
+RCTM,HSA-8849469,2,3,9606,"['UBC', 'AKT1']","['UBC', 'AKT1']",0.00028,0.0171,PTK6 Regulates RTKs and Their Effectors AKT1 and DOK1,C1
+KEGG,hsa01522,4,56,9606,"['TP53', 'EGFR', 'SRC', 'AKT1']","['TP53', 'EGFR', 'SRC', 'AKT1']",0.0018,0.0174,Endocrine resistance,C1
+Process,GO:0120035,8,176,9606,"['GSK3A', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'CDK5', 'AKT1']","['GSK3A', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'CDK5', 'AKT1']",0.00013,0.0174,Regulation of plasma membrane bounded cell projection organization,C1
+RCTM,HSA-1643685,12,468,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'IL6', 'CDK5', 'UBC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'IL6', 'CDK5', 'UBC', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",0.0003,0.0176,Disease,C1
+RCTM,HSA-109581,5,65,9606,"['TP53', 'MAPT', 'UBC', 'AKT1', 'CTNNB1']","['TP53', 'MAPT', 'UBC', 'AKT1', 'CTNNB1']",0.00031,0.0176,Apoptosis,C1
+WikiPathways,WP4659,5,79,9606,"['EGFR', 'GSK3B', 'SRC', 'AKT1', 'CTNNB1']","['EGFR', 'GSK3B', 'SRC', 'AKT1', 'CTNNB1']",0.00077,0.0182,Gastrin signaling,C1
+WikiPathways,WP4216,4,45,9606,"['TP53', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'GSK3B', 'AKT1', 'CTNNB1']",0.00079,0.0182,Chromosomal and microsatellite instability in colorectal cancer ,C1
+WikiPathways,WP23,4,45,9606,"['GSK3A', 'GSK3B', 'AKT1', 'PLCG2']","['GSK3A', 'GSK3B', 'AKT1', 'PLCG2']",0.00079,0.0182,B cell receptor signaling,C1
+WikiPathways,WP2583,3,20,9606,"['GSK3A', 'GSK3B', 'AKT1']","['GSK3A', 'GSK3B', 'AKT1']",0.00085,0.0187,T cell receptor and co stimulatory signaling,C1
+WikiPathways,WP4396,5,81,9606,"['GSK3A', 'GSK3B', 'INS', 'IL6', 'AKT1']","['GSK3A', 'GSK3B', 'INS', 'IL6', 'AKT1']",0.00086,0.0187,Nonalcoholic fatty liver disease,C1
+RCTM,HSA-5358747,2,4,9606,"['GSK3B', 'CTNNB1']","['GSK3B', 'CTNNB1']",0.00055,0.0188,CTNNB1 S33 mutants arent phosphorylated,C1
+RCTM,HSA-9683610,2,4,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",0.00055,0.0188,Maturation of nucleoprotein,C1
+RCTM,HSA-9694631,2,4,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",0.00055,0.0188,Maturation of nucleoprotein,C1
+RCTM,HSA-8939902,3,15,9606,"['STUB1', 'GSK3B', 'UBC']","['STUB1', 'GSK3B', 'UBC']",0.00035,0.0188,Regulation of RUNX2 expression and activity,C1
+RCTM,HSA-73894,4,40,9606,"['PPP5C', 'TP53', 'UBC', 'ACTB']","['PPP5C', 'TP53', 'UBC', 'ACTB']",0.0005,0.0188,DNA Repair,C1
+RCTM,HSA-5358752,2,4,9606,"['GSK3B', 'CTNNB1']","['GSK3B', 'CTNNB1']",0.00055,0.0188,CTNNB1 T41 mutants arent phosphorylated,C1
+RCTM,HSA-69615,3,17,9606,"['TP53', 'GSK3B', 'UBC']","['TP53', 'GSK3B', 'UBC']",0.00052,0.0188,G1/S DNA Damage Checkpoints,C1
+RCTM,HSA-6804759,2,4,9606,"['TP53', 'AKT1']","['TP53', 'AKT1']",0.00055,0.0188,Regulation of TP53 Activity through Association with Co-factors,C1
+RCTM,HSA-6804757,3,17,9606,"['TP53', 'UBC', 'AKT1']","['TP53', 'UBC', 'AKT1']",0.00052,0.0188,Regulation of TP53 Degradation,C1
+RCTM,HSA-5358749,2,4,9606,"['GSK3B', 'CTNNB1']","['GSK3B', 'CTNNB1']",0.00055,0.0188,CTNNB1 S37 mutants arent phosphorylated,C1
+RCTM,HSA-5358751,2,4,9606,"['GSK3B', 'CTNNB1']","['GSK3B', 'CTNNB1']",0.00055,0.0188,CTNNB1 S45 mutants arent phosphorylated,C1
+RCTM,HSA-349425,2,4,9606,"['TP53', 'UBC']","['TP53', 'UBC']",0.00055,0.0188,Autodegradation of the E3 ubiquitin ligase COP1,C1
+RCTM,HSA-196299,2,4,9606,"['GSK3B', 'CTNNB1']","['GSK3B', 'CTNNB1']",0.00055,0.0188,Beta-catenin phosphorylation cascade,C1
+RCTM,HSA-388841,5,73,9606,"['GSK3B', 'SRC', 'UBC', 'AKT1', 'CTNNB1']","['GSK3B', 'SRC', 'UBC', 'AKT1', 'CTNNB1']",0.00053,0.0188,Regulation of T cell activation by CD28 family,C1
+RCTM,HSA-418886,2,4,9606,"['SRC', 'UNC5C']","['SRC', 'UNC5C']",0.00055,0.0188,Netrin mediated repulsion signals,C1
+RCTM,HSA-5339716,2,4,9606,"['GSK3B', 'CTNNB1']","['GSK3B', 'CTNNB1']",0.00055,0.0188,Signaling by GSK3beta mutants,C1
+RCTM,HSA-3769402,3,15,9606,"['UBC', 'AKT1', 'CTNNB1']","['UBC', 'AKT1', 'CTNNB1']",0.00035,0.0188,Deactivation of the beta-catenin transactivating complex,C1
+RCTM,HSA-5693565,3,17,9606,"['PPP5C', 'TP53', 'UBC']","['PPP5C', 'TP53', 'UBC']",0.00052,0.0188,Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks,C1
+Process,GO:0010975,7,131,9606,"['GSK3A', 'GSK3B', 'MAPT', 'DBN1', 'INS', 'CDK5', 'AKT1']","['GSK3A', 'GSK3B', 'MAPT', 'DBN1', 'INS', 'CDK5', 'AKT1']",0.00014,0.019,Regulation of neuron projection development,C1
+Process,GO:0016567,5,56,9606,"['STUB1', 'EGFR', 'UBC', 'AKT1', 'CTNNB1']","['STUB1', 'EGFR', 'UBC', 'AKT1', 'CTNNB1']",0.00015,0.0193,Protein ubiquitination,C1
+Process,GO:0035794,3,12,9606,"['GSK3A', 'TP53', 'GSK3B']","['GSK3A', 'TP53', 'GSK3B']",0.00017,0.0194,Positive regulation of mitochondrial membrane permeability,C1
+Process,GO:0060828,5,57,9606,"['GSK3A', 'EGFR', 'GSK3B', 'SRC', 'CTNNB1']","['GSK3A', 'EGFR', 'GSK3B', 'SRC', 'CTNNB1']",0.00016,0.0194,Regulation of canonical Wnt signaling pathway,C1
+Process,GO:0080135,7,134,9606,"['STUB1', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'AKT1', 'ACTB']","['STUB1', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'AKT1', 'ACTB']",0.00017,0.0194,Regulation of cellular response to stress,C1
+Process,GO:1901699,9,236,9606,"['GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'GSK3B', 'SRC', 'INS', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",0.00016,0.0194,Cellular response to nitrogen compound,C1
+RCTM,HSA-177929,3,18,9606,"['EGFR', 'SRC', 'UBC']","['EGFR', 'SRC', 'UBC']",0.00062,0.0195,Signaling by EGFR,C1
+RCTM,HSA-6804756,3,18,9606,"['TP53', 'CDK5', 'UBC']","['TP53', 'CDK5', 'UBC']",0.00062,0.0195,Regulation of TP53 Activity through Phosphorylation,C1
+Process,GO:0045595,12,444,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",0.00018,0.0196,Regulation of cell differentiation,C1
+Function,GO:0051879,4,25,9606,"['PPP5C', 'STUB1', 'MAPT', 'CDK5']","['PPP5C', 'STUB1', 'MAPT', 'CDK5']",7.64e-05,0.0205,Hsp90 protein binding,C1
+WikiPathways,WP2870,3,21,9606,"['EGFR', 'AKT1', 'CTNNB1']","['EGFR', 'AKT1', 'CTNNB1']",0.00098,0.0209,Extracellular vesicle mediated signaling in recipient cells,C1
+Process,GO:0051054,5,59,9606,"['EGFR', 'IL6', 'AKT1', 'ACTB', 'CTNNB1']","['EGFR', 'IL6', 'AKT1', 'ACTB', 'CTNNB1']",0.00019,0.0211,Positive regulation of DNA metabolic process,C1
+WikiPathways,WP4674,4,48,9606,"['TP53', 'EGFR', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'AKT1', 'CTNNB1']",0.001,0.0211,Head and neck squamous cell carcinoma,C1
+Function,GO:0050321,3,10,9606,"['GSK3A', 'GSK3B', 'CDK5']","['GSK3A', 'GSK3B', 'CDK5']",9.52e-05,0.0219,Tau-protein kinase activity,C1
+RCTM,HSA-201681,4,44,9606,"['GSK3B', 'UBC', 'AKT1', 'CTNNB1']","['GSK3B', 'UBC', 'AKT1', 'CTNNB1']",0.00073,0.0219,TCF dependent signaling in response to WNT,C1
+RCTM,HSA-2219528,5,78,9606,"['GSK3A', 'EGFR', 'GSK3B', 'SRC', 'AKT1']","['GSK3A', 'EGFR', 'GSK3B', 'SRC', 'AKT1']",0.00072,0.0219,PI3K/AKT Signaling in Cancer,C1
+Process,GO:1902531,13,534,9606,"['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'AKT1', 'PLCG2', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'AKT1', 'PLCG2', 'CTNNB1']",0.00021,0.0222,Regulation of intracellular signal transduction,C1
+Process,GO:0032436,4,32,9606,"['STUB1', 'GSK3A', 'GSK3B', 'AKT1']","['STUB1', 'GSK3A', 'GSK3B', 'AKT1']",0.00021,0.0222,Positive regulation of proteasomal ubiquitin-dependent protein catabolic process,C1
+Process,GO:0010721,6,96,9606,"['GSK3A', 'TP53', 'GSK3B', 'IL6', 'CDK5', 'CTNNB1']","['GSK3A', 'TP53', 'GSK3B', 'IL6', 'CDK5', 'CTNNB1']",0.00021,0.0222,Negative regulation of cell development,C1
+Process,GO:0050793,14,627,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",0.00022,0.0226,Regulation of developmental process,C1
+KEGG,hsa04072,4,61,9606,"['EGFR', 'INS', 'AKT1', 'PLCG2']","['EGFR', 'INS', 'AKT1', 'PLCG2']",0.0025,0.0226,Phospholipase D signaling pathway,C1
+KEGG,hsa04625,4,61,9606,"['SRC', 'IL6', 'AKT1', 'PLCG2']","['SRC', 'IL6', 'AKT1', 'PLCG2']",0.0025,0.0226,C-type lectin receptor signaling pathway,C1
+Process,GO:0007346,6,97,9606,"['TP53', 'EGFR', 'INS', 'AKT1', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'INS', 'AKT1', 'ACTB', 'CTNNB1']",0.00022,0.0227,Regulation of mitotic cell cycle,C1
+Process,GO:0038128,3,13,9606,"['STUB1', 'EGFR', 'SRC']","['STUB1', 'EGFR', 'SRC']",0.00022,0.0227,ERBB2 signaling pathway,C1
+WikiPathways,WP3878,3,22,9606,"['PPP5C', 'TP53', 'CDK5']","['PPP5C', 'TP53', 'CDK5']",0.0011,0.0229,ATM signaling in development and disease ,C1
+Process,GO:0060079,4,33,9606,"['GSK3A', 'GSK3B', 'CDK5', 'AKT1']","['GSK3A', 'GSK3B', 'CDK5', 'AKT1']",0.00023,0.0232,Excitatory postsynaptic potential,C1
+WikiPathways,WP2355,4,50,9606,"['GSK3B', 'AKT1', 'PLCG2', 'CTNNB1']","['GSK3B', 'AKT1', 'PLCG2', 'CTNNB1']",0.0012,0.0235,Corticotropin releasing hormone signaling,C1
+RCTM,HSA-69278,5,81,9606,"['TP53', 'GSK3B', 'SRC', 'UBC', 'AKT1']","['TP53', 'GSK3B', 'SRC', 'UBC', 'AKT1']",0.00086,0.0245,"Cell Cycle, Mitotic",C1
+RCTM,HSA-5674400,3,20,9606,"['GSK3A', 'GSK3B', 'AKT1']","['GSK3A', 'GSK3B', 'AKT1']",0.00085,0.0245,Constitutive Signaling by AKT1 E17K in Cancer,C1
+RCTM,HSA-69242,3,20,9606,"['GSK3B', 'UBC', 'AKT1']","['GSK3B', 'UBC', 'AKT1']",0.00085,0.0245,S Phase,C1
+KEGG,hsa04151,6,155,9606,"['TP53', 'EGFR', 'GSK3B', 'INS', 'IL6', 'AKT1']","['TP53', 'EGFR', 'GSK3B', 'INS', 'IL6', 'AKT1']",0.0028,0.0245,PI3K-Akt signaling pathway,C1
+RCTM,HSA-75815,2,5,9606,"['GSK3B', 'UBC']","['GSK3B', 'UBC']",0.00092,0.0249,Ubiquitin-dependent degradation of Cyclin D,C1
+RCTM,HSA-1253288,2,5,9606,"['SRC', 'UBC']","['SRC', 'UBC']",0.00092,0.0249,Downregulation of ERBB4 signaling,C1
+WikiPathways,WP3981,3,23,9606,"['TP53', 'GSK3B', 'CTNNB1']","['TP53', 'GSK3B', 'CTNNB1']",0.0013,0.025,miRNA regulation of prostate cancer signaling,C1
+RCTM,HSA-9824439,4,47,9606,"['GSK3A', 'SRC', 'UBC', 'CTNNB1']","['GSK3A', 'SRC', 'UBC', 'CTNNB1']",0.00094,0.0251,Bacterial Infection Pathways,C1
+Process,GO:0034333,2,3,9606,"['ACTB', 'CTNNB1']","['ACTB', 'CTNNB1']",0.00028,0.0254,Adherens junction assembly,C1
+Process,GO:0036016,2,3,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",0.00028,0.0254,Cellular response to interleukin-3,C1
+Process,GO:0051246,11,387,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']",0.00028,0.0254,Regulation of protein metabolic process,C1
+Process,GO:1901030,2,3,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",0.00028,0.0254,Positive regulation of mitochondrial outer membrane permeabilization involved in apoptotic signaling pathway,C1
+RCTM,HSA-9680350,3,21,9606,"['SRC', 'UBC', 'PLCG2']","['SRC', 'UBC', 'PLCG2']",0.00098,0.0256,Signaling by CSF1 (M-CSF) in myeloid cells,C1
+RCTM,HSA-199991,6,127,9606,"['EGFR', 'SRC', 'INS', 'UBC', 'AKT1', 'ACTB']","['EGFR', 'SRC', 'INS', 'UBC', 'AKT1', 'ACTB']",0.00098,0.0256,Membrane Trafficking,C1
+Process,GO:0009056,11,390,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'CDK5', 'UBC', 'AKT1', 'PLCG2', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'CDK5', 'UBC', 'AKT1', 'PLCG2', 'CTNNB1']",0.0003,0.0259,Catabolic process,C1
+Process,GO:0048699,10,319,9606,"['TP53', 'EGFR', 'GSK3B', 'MAPT', 'DBN1', 'IL6', 'UNC5C', 'CDK5', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'MAPT', 'DBN1', 'IL6', 'UNC5C', 'CDK5', 'ACTB', 'CTNNB1']",0.00029,0.0259,Generation of neurons,C1
+Process,GO:2000045,4,35,9606,"['TP53', 'EGFR', 'AKT1', 'ACTB']","['TP53', 'EGFR', 'AKT1', 'ACTB']",0.0003,0.0259,Regulation of G1/S transition of mitotic cell cycle,C1
+WikiPathways,WP2828,3,24,9606,"['TP53', 'EGFR', 'SRC']","['TP53', 'EGFR', 'SRC']",0.0015,0.0261,Bladder cancer,C1
+WikiPathways,WP2036,3,24,9606,"['GSK3B', 'AKT1', 'CTNNB1']","['GSK3B', 'AKT1', 'CTNNB1']",0.0015,0.0261,TNF related weak inducer of apoptosis TWEAK signaling,C1
+WikiPathways,WP4481,3,24,9606,"['IL6', 'AKT1', 'PLCG2']","['IL6', 'AKT1', 'PLCG2']",0.0015,0.0261,Resistin as a regulator of inflammation,C1
+WikiPathways,WP5289,3,24,9606,"['GSK3B', 'SRC', 'CDK5']","['GSK3B', 'SRC', 'CDK5']",0.0015,0.0261,Axon guidance,C1
+Process,GO:0010638,7,148,9606,"['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'INS', 'CTNNB1']","['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'INS', 'CTNNB1']",0.00031,0.027,Positive regulation of organelle organization,C1
+Process,GO:0010506,7,149,9606,"['STUB1', 'GSK3A', 'TP53', 'GSK3B', 'MAPT', 'CDK5', 'AKT1']","['STUB1', 'GSK3A', 'TP53', 'GSK3B', 'MAPT', 'CDK5', 'AKT1']",0.00033,0.0273,Regulation of autophagy,C1
+Process,GO:0022008,11,393,9606,"['TP53', 'EGFR', 'GSK3B', 'MAPT', 'DBN1', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'MAPT', 'DBN1', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",0.00032,0.0273,Neurogenesis,C1
+Process,GO:0043066,10,323,9606,"['PPP5C', 'STUB1', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'AKT1', 'CTNNB1']","['PPP5C', 'STUB1', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'AKT1', 'CTNNB1']",0.00033,0.0273,Negative regulation of apoptotic process,C1
+Process,GO:0007166,13,557,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'CTNNB1']",0.00034,0.0274,Cell surface receptor signaling pathway,C1
+Process,GO:0007399,13,557,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'ACTB', 'CTNNB1']",0.00034,0.0274,Nervous system development,C1
+Process,GO:0021795,3,15,9606,"['EGFR', 'CDK5', 'CTNNB1']","['EGFR', 'CDK5', 'CTNNB1']",0.00035,0.0283,Cerebral cortex cell migration,C1
+KEGG,hsa05165,5,110,9606,"['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",0.0034,0.0293,Human papillomavirus infection,C1
+Component,GO:0120025,13,519,9606,"['PPP5C', 'GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['PPP5C', 'GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",0.00015,0.0299,Plasma membrane bounded cell projection,C1
+Component,GO:0140535,6,94,9606,"['PPP5C', 'STUB1', 'GSK3A', 'GSK3B', 'ACTB', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'GSK3B', 'ACTB', 'CTNNB1']",0.00019,0.0299,Intracellular protein-containing complex,C1
+Process,GO:0045596,8,205,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'IL6', 'CDK5', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'IL6', 'CDK5', 'ACTB', 'CTNNB1']",0.00038,0.0301,Negative regulation of cell differentiation,C1
+Process,GO:0043065,8,205,9606,"['STUB1', 'GSK3A', 'TP53', 'GSK3B', 'IL6', 'UNC5C', 'CDK5', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'GSK3B', 'IL6', 'UNC5C', 'CDK5', 'CTNNB1']",0.00038,0.0301,Positive regulation of apoptotic process,C1
+Process,GO:0031401,6,107,9606,"['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'IL6', 'AKT1']","['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'IL6', 'AKT1']",0.00039,0.0303,Positive regulation of protein modification process,C1
+WikiPathways,WP4191,2,7,9606,"['TP53', 'AKT1']","['TP53', 'AKT1']",0.0019,0.0313,Caloric restriction and aging,C1
+WikiPathways,WP3931,4,56,9606,"['EGFR', 'GSK3B', 'AKT1', 'CTNNB1']","['EGFR', 'GSK3B', 'AKT1', 'CTNNB1']",0.0018,0.0313,Embryonic stem cell pluripotency pathways,C1
+WikiPathways,WP4172,6,145,9606,"['TP53', 'EGFR', 'GSK3B', 'INS', 'IL6', 'AKT1']","['TP53', 'EGFR', 'GSK3B', 'INS', 'IL6', 'AKT1']",0.002,0.0313,PI3K Akt signaling,C1
+WikiPathways,WP3915,4,57,9606,"['GSK3A', 'GSK3B', 'INS', 'AKT1']","['GSK3A', 'GSK3B', 'INS', 'AKT1']",0.002,0.0313,Angiopoietin like protein 8 regulatory pathway,C1
+WikiPathways,WP5447,2,7,9606,"['INS', 'IL6']","['INS', 'IL6']",0.0019,0.0313,GLP 1 in pancreatic islet cells,C1
+WikiPathways,WP3664,2,7,9606,"['GSK3B', 'CTNNB1']","['GSK3B', 'CTNNB1']",0.0019,0.0313,Regulation of Wnt B catenin signaling by small molecule compounds,C1
+WikiPathways,WP5497,3,27,9606,"['EGFR', 'INS', 'AKT1']","['EGFR', 'INS', 'AKT1']",0.0021,0.0318,Cyclin dependent kinase 4 6 inhibitors in breast cancer,C1
+WikiPathways,WP1982,3,27,9606,"['GSK3A', 'INS', 'AKT1']","['GSK3A', 'INS', 'AKT1']",0.0021,0.0318,Sterol regulatory element binding proteins SREBP signaling,C1
+KEGG,hsa04722,4,69,9606,"['TP53', 'GSK3B', 'AKT1', 'PLCG2']","['TP53', 'GSK3B', 'AKT1', 'PLCG2']",0.004,0.033,Neurotrophin signaling pathway,C1
+Process,GO:0048477,3,16,9606,"['SRC', 'AKT1', 'CTNNB1']","['SRC', 'AKT1', 'CTNNB1']",0.00043,0.0332,Oogenesis,C1
+RCTM,HSA-5673001,5,89,9606,"['PPP5C', 'EGFR', 'SRC', 'UBC', 'ACTB']","['PPP5C', 'EGFR', 'SRC', 'UBC', 'ACTB']",0.0013,0.034,RAF/MAP kinase cascade,C1
+RCTM,HSA-8941858,2,6,9606,"['SRC', 'UBC']","['SRC', 'UBC']",0.0014,0.034,Regulation of RUNX3 expression and activity,C1
+RCTM,HSA-5696394,2,6,9606,"['UBC', 'ACTB']","['UBC', 'ACTB']",0.0014,0.034,DNA Damage Recognition in GG-NER,C1
+KEGG,hsa05200,7,227,9606,"['TP53', 'EGFR', 'GSK3B', 'IL6', 'AKT1', 'PLCG2', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'IL6', 'AKT1', 'PLCG2', 'CTNNB1']",0.0042,0.034,Pathways in cancer,C1
+Process,GO:0071216,6,110,9606,"['GSK3A', 'TP53', 'GSK3B', 'IL6', 'AKT1', 'PLCG2']","['GSK3A', 'TP53', 'GSK3B', 'IL6', 'AKT1', 'PLCG2']",0.00045,0.034,Cellular response to biotic stimulus,C1
+Process,GO:0060341,7,157,9606,"['EGFR', 'GSK3B', 'SRC', 'INS', 'CDK5', 'AKT1', 'ACTB']","['EGFR', 'GSK3B', 'SRC', 'INS', 'CDK5', 'AKT1', 'ACTB']",0.00046,0.034,Regulation of cellular localization,C1
+Process,GO:0036211,8,210,9606,"['PPP5C', 'STUB1', 'EGFR', 'GSK3B', 'SRC', 'UBC', 'AKT1', 'CTNNB1']","['PPP5C', 'STUB1', 'EGFR', 'GSK3B', 'SRC', 'UBC', 'AKT1', 'CTNNB1']",0.00045,0.034,Protein modification process,C1
+WikiPathways,WP364,3,28,9606,"['GSK3B', 'IL6', 'AKT1']","['GSK3B', 'IL6', 'AKT1']",0.0023,0.0348,IL6 signaling,C1
+WikiPathways,WP2324,4,60,9606,"['EGFR', 'SRC', 'INS', 'AKT1']","['EGFR', 'SRC', 'INS', 'AKT1']",0.0024,0.0349,AGE RAGE pathway,C1
+Process,GO:0007420,8,212,9606,"['TP53', 'EGFR', 'GSK3B', 'SRC', 'UNC5C', 'CDK5', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'SRC', 'UNC5C', 'CDK5', 'ACTB', 'CTNNB1']",0.00048,0.0356,Brain development,C1
+Process,GO:1902532,8,213,9606,"['PPP5C', 'STUB1', 'GSK3A', 'GSK3B', 'SRC', 'INS', 'AKT1', 'CTNNB1']","['PPP5C', 'STUB1', 'GSK3A', 'GSK3B', 'SRC', 'INS', 'AKT1', 'CTNNB1']",0.0005,0.0361,Negative regulation of intracellular signal transduction,C1
+RCTM,HSA-4420097,4,53,9606,"['SRC', 'AKT1', 'ACTB', 'CTNNB1']","['SRC', 'AKT1', 'ACTB', 'CTNNB1']",0.0015,0.0361,VEGFA-VEGFR2 Pathway,C1
+Process,GO:0033043,9,274,9606,"['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'INS', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'INS', 'AKT1', 'ACTB', 'CTNNB1']",0.00051,0.0362,Regulation of organelle organization,C1
+Process,GO:0032507,3,17,9606,"['DBN1', 'CDK5', 'AKT1']","['DBN1', 'CDK5', 'AKT1']",0.00052,0.0362,Maintenance of protein location in cell,C1
+Process,GO:0007281,4,40,9606,"['GSK3A', 'SRC', 'AKT1', 'CTNNB1']","['GSK3A', 'SRC', 'AKT1', 'CTNNB1']",0.0005,0.0362,Germ cell development,C1
+KEGG,hsa04068,4,72,9606,"['EGFR', 'INS', 'IL6', 'AKT1']","['EGFR', 'INS', 'IL6', 'AKT1']",0.0046,0.0367,FoxO signaling pathway,C1
+Process,GO:0019082,2,4,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",0.00055,0.037,Viral protein processing,C1
+Process,GO:0051960,7,162,9606,"['TP53', 'MAPT', 'DBN1', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']","['TP53', 'MAPT', 'DBN1', 'IL6', 'CDK5', 'AKT1', 'CTNNB1']",0.00055,0.037,Regulation of nervous system development,C1
+Process,GO:1903799,2,4,9606,"['TP53', 'IL6']","['TP53', 'IL6']",0.00055,0.037,Negative regulation of miRNA processing,C1
+WikiPathways,WP61,3,29,9606,"['GSK3B', 'SRC', 'AKT1']","['GSK3B', 'SRC', 'AKT1']",0.0026,0.0373,Notch signaling,C1
+KEGG,hsa05120,3,36,9606,"['EGFR', 'SRC', 'PLCG2']","['EGFR', 'SRC', 'PLCG2']",0.0048,0.0373,Epithelial cell signaling in Helicobacter pylori infection,C1
+WikiPathways,WP710,4,62,9606,"['TP53', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'GSK3B', 'AKT1', 'CTNNB1']",0.0027,0.0375,DNA damage response only ATM dependent ,C1
+WikiPathways,WP5434,7,210,9606,"['TP53', 'EGFR', 'GSK3B', 'IL6', 'AKT1', 'PLCG2', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'IL6', 'AKT1', 'PLCG2', 'CTNNB1']",0.0027,0.0375,Cancer pathways,C1
+Process,GO:0051093,9,278,9606,"['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'IL6', 'CDK5', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'IL6', 'CDK5', 'ACTB', 'CTNNB1']",0.00057,0.0377,Negative regulation of developmental process,C1
+Process,GO:0045785,7,163,9606,"['GSK3A', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'ACTB', 'CTNNB1']","['GSK3A', 'GSK3B', 'SRC', 'IL6', 'AKT1', 'ACTB', 'CTNNB1']",0.00058,0.0377,Positive regulation of cell adhesion,C1
+Process,GO:0030168,4,42,9606,"['SRC', 'IL6', 'PLCG2', 'ACTB']","['SRC', 'IL6', 'PLCG2', 'ACTB']",0.00061,0.0382,Platelet activation,C1
+Process,GO:0032204,3,18,9606,"['TP53', 'SRC', 'CTNNB1']","['TP53', 'SRC', 'CTNNB1']",0.00062,0.0382,Regulation of telomere maintenance,C1
+Process,GO:1902808,3,18,9606,"['EGFR', 'AKT1', 'PLCG2']","['EGFR', 'AKT1', 'PLCG2']",0.00062,0.0382,Positive regulation of cell cycle G1/S phase transition,C1
+Process,GO:0045862,5,75,9606,"['STUB1', 'GSK3A', 'GSK3B', 'SRC', 'AKT1']","['STUB1', 'GSK3A', 'GSK3B', 'SRC', 'AKT1']",0.0006,0.0382,Positive regulation of proteolysis,C1
+WikiPathways,WP707,3,30,9606,"['TP53', 'CDK5', 'AKT1']","['TP53', 'CDK5', 'AKT1']",0.0028,0.0386,DNA damage response,C1
+WikiPathways,WP4239,4,63,9606,"['TP53', 'GSK3B', 'AKT1', 'CTNNB1']","['TP53', 'GSK3B', 'AKT1', 'CTNNB1']",0.0028,0.0386,Epithelial to mesenchymal transition in colorectal cancer,C1
+KEGG,hsa04662,3,37,9606,"['GSK3B', 'AKT1', 'PLCG2']","['GSK3B', 'AKT1', 'PLCG2']",0.0052,0.0388,B cell receptor signaling pathway,C1
+KEGG,hsa05162,4,75,9606,"['TP53', 'GSK3B', 'IL6', 'AKT1']","['TP53', 'GSK3B', 'IL6', 'AKT1']",0.0054,0.0388,Measles,C1
+KEGG,hsa04936,4,75,9606,"['GSK3B', 'IL6', 'AKT1', 'CTNNB1']","['GSK3B', 'IL6', 'AKT1', 'CTNNB1']",0.0054,0.0388,Alcoholic liver disease,C1
+RCTM,HSA-8848021,3,25,9606,"['EGFR', 'UBC', 'AKT1']","['EGFR', 'UBC', 'AKT1']",0.0017,0.0389,Signaling by PTK6,C1
+KEGG,hsa04370,3,38,9606,"['SRC', 'AKT1', 'PLCG2']","['SRC', 'AKT1', 'PLCG2']",0.0056,0.039,VEGF signaling pathway,C1
+KEGG,hsa05168,4,76,9606,"['TP53', 'SRC', 'IL6', 'AKT1']","['TP53', 'SRC', 'IL6', 'AKT1']",0.0056,0.039,Herpes simplex virus 1 infection,C1
+Process,GO:0080134,11,424,9606,"['STUB1', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'AKT1', 'PLCG2', 'ACTB']","['STUB1', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'INS', 'IL6', 'AKT1', 'PLCG2', 'ACTB']",0.00065,0.04,Regulation of response to stress,C1
+RCTM,HSA-9662851,3,26,9606,"['SRC', 'IL6', 'PLCG2']","['SRC', 'IL6', 'PLCG2']",0.0019,0.0407,Anti-inflammatory response favouring Leishmania parasite infection,C1
+RCTM,HSA-9604323,2,7,9606,"['UBC', 'AKT1']","['UBC', 'AKT1']",0.0019,0.0407,Negative regulation of NOTCH4 signaling,C1
+RCTM,HSA-6804760,2,7,9606,"['TP53', 'UBC']","['TP53', 'UBC']",0.0019,0.0407,Regulation of TP53 Activity through Methylation,C1
+RCTM,HSA-1358803,2,7,9606,"['UBC', 'AKT1']","['UBC', 'AKT1']",0.0019,0.0407,Downregulation of ERBB2:ERBB3 signaling,C1
+Process,GO:0021987,4,44,9606,"['EGFR', 'GSK3B', 'CDK5', 'CTNNB1']","['EGFR', 'GSK3B', 'CDK5', 'CTNNB1']",0.00073,0.0434,Cerebral cortex development,C1
+KEGG,hsa05230,3,40,9606,"['TP53', 'EGFR', 'AKT1']","['TP53', 'EGFR', 'AKT1']",0.0065,0.0441,Central carbon metabolism in cancer,C1
+Process,GO:0042176,6,121,9606,"['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'INS', 'AKT1']","['STUB1', 'GSK3A', 'EGFR', 'GSK3B', 'INS', 'AKT1']",0.00076,0.0445,Regulation of protein catabolic process,C1
+Process,GO:0007417,9,289,9606,"['TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'UNC5C', 'CDK5', 'ACTB', 'CTNNB1']","['TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'UNC5C', 'CDK5', 'ACTB', 'CTNNB1']",0.00077,0.0445,Central nervous system development,C1
+Process,GO:0051241,10,357,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'SRC', 'INS', 'IL6', 'CDK5', 'CTNNB1']",0.00076,0.0445,Negative regulation of multicellular organismal process,C1
+KEGG,hsa05110,2,13,9606,"['PLCG2', 'ACTB']","['PLCG2', 'ACTB']",0.0068,0.0455,Vibrio cholerae infection,C1
+Process,GO:0006006,4,45,9606,"['TP53', 'SRC', 'INS', 'AKT1']","['TP53', 'SRC', 'INS', 'AKT1']",0.00079,0.0457,Glucose metabolic process,C1
+Process,GO:0032879,13,603,9606,"['GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['GSK3A', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",0.00081,0.046,Regulation of localization,C1
+Process,GO:0005977,3,20,9606,"['GSK3A', 'GSK3B', 'AKT1']","['GSK3A', 'GSK3B', 'AKT1']",0.00085,0.0475,Glycogen metabolic process,C1
+Process,GO:0031663,3,20,9606,"['GSK3A', 'AKT1', 'PLCG2']","['GSK3A', 'AKT1', 'PLCG2']",0.00085,0.0475,Lipopolysaccharide-mediated signaling pathway,C1
+Process,GO:2001242,5,81,9606,"['TP53', 'SRC', 'INS', 'AKT1', 'CTNNB1']","['TP53', 'SRC', 'INS', 'AKT1', 'CTNNB1']",0.00086,0.0476,Regulation of intrinsic apoptotic signaling pathway,C1
+Process,GO:0032006,4,46,9606,"['GSK3A', 'GSK3B', 'SRC', 'AKT1']","['GSK3A', 'GSK3B', 'SRC', 'AKT1']",0.00086,0.0476,Regulation of TOR signaling,C1
+WikiPathways,WP5180,3,33,9606,"['TP53', 'GSK3B', 'MAPT']","['TP53', 'GSK3B', 'MAPT']",0.0037,0.0479,DYRK1A involvement regarding cell proliferation in brain development,C1
+WikiPathways,WP4136,3,33,9606,"['SRC', 'IL6', 'AKT1']","['SRC', 'IL6', 'AKT1']",0.0037,0.0479,Fibrin complement receptor 3 signaling,C1
+WikiPathways,WP4747,3,33,9606,"['TP53', 'SRC', 'AKT1']","['TP53', 'SRC', 'AKT1']",0.0037,0.0479,Netrin UNC5B signaling,C1
+WikiPathways,WP304,3,33,9606,"['MAPT', 'SRC', 'AKT1']","['MAPT', 'SRC', 'AKT1']",0.0037,0.0479,Kit receptor signaling,C1
+Process,GO:0048468,12,520,9606,"['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['GSK3A', 'TP53', 'GSK3B', 'MAPT', 'SRC', 'IL6', 'UNC5C', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",0.00089,0.0486,Cell development,C1
+WikiPathways,WP382,5,113,9606,"['PPP5C', 'TP53', 'EGFR', 'MAPT', 'AKT1']","['PPP5C', 'TP53', 'EGFR', 'MAPT', 'AKT1']",0.0039,0.0488,MAPK signaling,C1
+WikiPathways,WP4872,2,10,9606,"['GSK3B', 'CTNNB1']","['GSK3B', 'CTNNB1']",0.004,0.0492,MAP3K1 role in promoting and blocking gonadal determination,C1
+WikiPathways,WP500,2,10,9606,"['GSK3A', 'GSK3B']","['GSK3A', 'GSK3B']",0.004,0.0492,Glycogen synthesis and degradation,C1
+Process,GO:0021819,2,5,9606,"['CDK5', 'CTNNB1']","['CDK5', 'CTNNB1']",0.00092,0.0493,Layer formation in cerebral cortex,C1
+Process,GO:1990791,2,5,9606,"['UNC5C', 'CTNNB1']","['UNC5C', 'CTNNB1']",0.00092,0.0493,Dorsal root ganglion development,C1
+Process,GO:1903939,2,5,9606,"['GSK3B', 'AKT1']","['GSK3B', 'AKT1']",0.00092,0.0493,Regulation of TORC2 signaling,C1
+Process,GO:0051239,15,813,9606,"['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']","['STUB1', 'GSK3A', 'TP53', 'EGFR', 'GSK3B', 'MAPT', 'SRC', 'DBN1', 'INS', 'IL6', 'CDK5', 'AKT1', 'PLCG2', 'ACTB', 'CTNNB1']",0.00093,0.0497,Regulation of multicellular organismal process,C1
+Process,GO:0042982,6,17,9606,"['APOA1', 'APOE', 'ADAM10', 'ABCA7', 'PSEN1', 'PSEN2']","['APOA1', 'APOE', 'ADAM10', 'ABCA7', 'PSEN1', 'PSEN2']",1.95e-09,7.79e-06,Amyloid precursor protein metabolic process,C2
+Process,GO:1905906,5,8,9606,"['APOE', 'APP', 'CLU', 'PSEN1', 'TREM2']","['APOE', 'APP', 'CLU', 'PSEN1', 'TREM2']",1.5e-09,7.79e-06,Regulation of amyloid fibril formation,C2
+Process,GO:1905908,4,4,9606,"['APOE', 'APP', 'CLU', 'PSEN1']","['APOE', 'APP', 'CLU', 'PSEN1']",4.09e-09,1.09e-05,Positive regulation of amyloid fibril formation,C2
+Process,GO:0042987,5,14,9606,"['APOA1', 'ADAM10', 'ABCA7', 'PSEN1', 'PSEN2']","['APOA1', 'ADAM10', 'ABCA7', 'PSEN1', 'PSEN2']",5.2e-08,0.0001,Amyloid precursor protein catabolic process,C2
+Process,GO:0034205,4,9,9606,"['APOA1', 'ABCA7', 'PSEN1', 'PSEN2']","['APOA1', 'ABCA7', 'PSEN1', 'PSEN2']",5.02e-07,0.00057,Amyloid-beta formation,C2
+Process,GO:0050435,5,21,9606,"['APOA1', 'ABCA7', 'PSEN1', 'PSEN2', 'TREM2']","['APOA1', 'ABCA7', 'PSEN1', 'PSEN2', 'TREM2']",5.1e-07,0.00057,Amyloid-beta metabolic process,C2
+Process,GO:1902995,3,3,9606,"['APOA1', 'APOE', 'ABCA7']","['APOA1', 'APOE', 'ABCA7']",5.69e-07,0.00057,Positive regulation of phospholipid efflux,C2
+Process,GO:0033700,4,10,9606,"['APOA1', 'APOE', 'ABCA7', 'APOC1']","['APOA1', 'APOE', 'ABCA7', 'APOC1']",8.32e-07,0.00074,Phospholipid efflux,C2
+Component,GO:0005783,12,345,9606,"['APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'APOC1']","['APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'APOC1']",1.7e-06,0.00078,Endoplasmic reticulum,C2
+Component,GO:0005769,8,113,9606,"['APOA1', 'APOE', 'SORL1', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'PSEN2']","['APOA1', 'APOE', 'SORL1', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'PSEN2']",1.54e-06,0.00078,Early endosome,C2
+Process,GO:0015850,6,45,9606,"['APOA1', 'APOE', 'ABCA7', 'CLU', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'ABCA7', 'CLU', 'APOC1', 'SNCA']",1.12e-06,0.00081,Organic hydroxy compound transport,C2
+Process,GO:0030301,5,24,9606,"['APOA1', 'APOE', 'ABCA7', 'CLU', 'APOC1']","['APOA1', 'APOE', 'ABCA7', 'CLU', 'APOC1']",1.05e-06,0.00081,Cholesterol transport,C2
+Process,GO:0034377,4,14,9606,"['APOA1', 'APOE', 'ABCA7', 'APOC1']","['APOA1', 'APOE', 'ABCA7', 'APOC1']",3.88e-06,0.0016,Plasma lipoprotein particle assembly,C2
+Process,GO:0061900,5,31,9606,"['APP', 'CLU', 'PSEN1', 'TREM2', 'SNCA']","['APP', 'CLU', 'PSEN1', 'TREM2', 'SNCA']",4.05e-06,0.0016,Glial cell activation,C2
+Process,GO:0032374,5,31,9606,"['APOA1', 'APOE', 'ABCA7', 'TREM2', 'APOC1']","['APOA1', 'APOE', 'ABCA7', 'TREM2', 'APOC1']",4.05e-06,0.0016,Regulation of cholesterol transport,C2
+Process,GO:0033344,4,14,9606,"['APOA1', 'APOE', 'ABCA7', 'APOC1']","['APOA1', 'APOE', 'ABCA7', 'APOC1']",3.88e-06,0.0016,Cholesterol efflux,C2
+Process,GO:1900221,4,13,9606,"['APOE', 'ABCA7', 'CLU', 'TREM2']","['APOE', 'ABCA7', 'CLU', 'TREM2']",2.79e-06,0.0016,Regulation of amyloid-beta clearance,C2
+Process,GO:1902430,4,13,9606,"['APOE', 'SORL1', 'ABCA7', 'CLU']","['APOE', 'SORL1', 'ABCA7', 'CLU']",2.79e-06,0.0016,Negative regulation of amyloid-beta formation,C2
+Process,GO:0010875,4,15,9606,"['APOA1', 'APOE', 'ABCA7', 'TREM2']","['APOA1', 'APOE', 'ABCA7', 'TREM2']",5.27e-06,0.0019,Positive regulation of cholesterol efflux,C2
+RCTM,HSA-977225,6,44,9606,"['APOA1', 'APOE', 'SORL1', 'ADAM10', 'APP', 'SNCA']","['APOA1', 'APOE', 'SORL1', 'ADAM10', 'APP', 'SNCA']",9.76e-07,0.0019,Amyloid fiber formation,C2
+Component,GO:0034364,4,16,9606,"['APOA1', 'APOE', 'CLU', 'APOC1']","['APOA1', 'APOE', 'CLU', 'APOC1']",6.99e-06,0.0021,High-density lipoprotein particle,C2
+Process,GO:0043603,7,95,9606,"['APOA1', 'ADAM10', 'ABCA7', 'PSEN1', 'PSEN2', 'TREM2', 'SNCA']","['APOA1', 'ADAM10', 'ABCA7', 'PSEN1', 'PSEN2', 'TREM2', 'SNCA']",6.87e-06,0.0021,Amide metabolic process,C2
+Process,GO:0060627,9,192,9606,"['APOA1', 'APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'TREM2', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'TREM2', 'APOC1', 'SNCA']",8.43e-06,0.0024,Regulation of vesicle-mediated transport,C2
+Process,GO:1902903,7,100,9606,"['APOA1', 'APOE', 'APP', 'CLU', 'PSEN1', 'TREM2', 'SNCA']","['APOA1', 'APOE', 'APP', 'CLU', 'PSEN1', 'TREM2', 'SNCA']",9.72e-06,0.0025,Regulation of supramolecular fiber organization,C2
+Process,GO:0032879,14,603,9606,"['GRIN3B', 'APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'CLU', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']","['GRIN3B', 'APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'CLU', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']",1.09e-05,0.0027,Regulation of localization,C2
+Process,GO:1905907,3,6,9606,"['APOE', 'CLU', 'TREM2']","['APOE', 'CLU', 'TREM2']",1.12e-05,0.0027,Negative regulation of amyloid fibril formation,C2
+Process,GO:0051129,9,205,9606,"['APOA1', 'APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'TREM2', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'TREM2', 'APOC1', 'SNCA']",1.46e-05,0.0034,Negative regulation of cellular component organization,C2
+Process,GO:0090209,3,7,9606,"['APOE', 'SORL1', 'APOC1']","['APOE', 'SORL1', 'APOC1']",1.95e-05,0.0038,Negative regulation of triglyceride metabolic process,C2
+Process,GO:0045807,6,71,9606,"['APOA1', 'APOE', 'ABCA7', 'CLU', 'TREM2', 'SNCA']","['APOA1', 'APOE', 'ABCA7', 'CLU', 'TREM2', 'SNCA']",1.74e-05,0.0038,Positive regulation of endocytosis,C2
+Process,GO:0051049,13,518,9606,"['GRIN3B', 'APOA1', 'APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']","['GRIN3B', 'APOA1', 'APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']",1.77e-05,0.0038,Regulation of transport,C2
+Process,GO:0062013,6,72,9606,"['APOA1', 'APOE', 'APP', 'PSEN1', 'TREM2', 'SNCA']","['APOA1', 'APOE', 'APP', 'PSEN1', 'TREM2', 'SNCA']",1.88e-05,0.0038,Positive regulation of small molecule metabolic process,C2
+Process,GO:0002274,6,72,9606,"['ADAM10', 'APP', 'CLU', 'PSEN1', 'TREM2', 'SNCA']","['ADAM10', 'APP', 'CLU', 'PSEN1', 'TREM2', 'SNCA']",1.88e-05,0.0038,Myeloid leukocyte activation,C2
+Process,GO:1900223,3,7,9606,"['APOE', 'ABCA7', 'TREM2']","['APOE', 'ABCA7', 'TREM2']",1.95e-05,0.0038,Positive regulation of amyloid-beta clearance,C2
+Process,GO:0019216,7,112,9606,"['APOA1', 'APOE', 'SORL1', 'ABCA7', 'TREM2', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'SORL1', 'ABCA7', 'TREM2', 'APOC1', 'SNCA']",2.08e-05,0.004,Regulation of lipid metabolic process,C2
+Process,GO:0034248,5,43,9606,"['APOE', 'SORL1', 'ABCA7', 'CLU', 'SNCA']","['APOE', 'SORL1', 'ABCA7', 'CLU', 'SNCA']",2.16e-05,0.004,Regulation of amide metabolic process,C2
+Component,GO:0036477,10,290,9606,"['GRIN3B', 'APOE', 'SORL1', 'ADAM10', 'APP', 'CLU', 'PSEN1', 'HTT', 'GRIN1', 'SNCA']","['GRIN3B', 'APOE', 'SORL1', 'ADAM10', 'APP', 'CLU', 'PSEN1', 'HTT', 'GRIN1', 'SNCA']",3.16e-05,0.0041,Somatodendritic compartment,C2
+Function,GO:0060228,3,5,9606,"['APOA1', 'APOE', 'APOC1']","['APOA1', 'APOE', 'APOC1']",5.62e-06,0.0045,Phosphatidylcholine-sterol O-acyltransferase activator activity,C2
+Function,GO:0001540,6,56,9606,"['APOA1', 'APOE', 'SORL1', 'CLU', 'GRIN1', 'TREM2']","['APOA1', 'APOE', 'SORL1', 'CLU', 'GRIN1', 'TREM2']",4.23e-06,0.0045,Amyloid-beta binding,C2
+Component,GO:0042627,3,9,9606,"['APOA1', 'APOE', 'APOC1']","['APOA1', 'APOE', 'APOC1']",4.62e-05,0.0047,Chylomicron,C2
+Function,GO:0071813,4,18,9606,"['APOA1', 'APOE', 'SORL1', 'TREM2']","['APOA1', 'APOE', 'SORL1', 'TREM2']",1.16e-05,0.0047,Lipoprotein particle binding,C2
+Component,GO:0016234,4,25,9606,"['CLU', 'PSEN1', 'HTT', 'SNCA']","['CLU', 'PSEN1', 'HTT', 'SNCA']",4.63e-05,0.0047,Inclusion body,C2
+RCTM,HSA-8963898,4,15,9606,"['APOA1', 'APOE', 'A2M', 'APOC1']","['APOA1', 'APOE', 'A2M', 'APOC1']",5.27e-06,0.005,Plasma lipoprotein assembly,C2
+Process,GO:0034380,3,8,9606,"['APOA1', 'APOE', 'ABCA7']","['APOA1', 'APOE', 'ABCA7']",3.1e-05,0.0055,High-density lipoprotein particle assembly,C2
+Component,GO:0031410,13,594,9606,"['APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'A2M', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'SNCA']","['APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'A2M', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'SNCA']",9.07e-05,0.0061,Cytoplasmic vesicle,C2
+Component,GO:0005794,9,254,9606,"['APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'PSEN2']","['APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'PSEN2']",8.62e-05,0.0061,Golgi apparatus,C2
+Component,GO:0034361,3,11,9606,"['APOA1', 'APOE', 'APOC1']","['APOA1', 'APOE', 'APOC1']",8.98e-05,0.0061,Very-low-density lipoprotein particle,C2
+Process,GO:0062012,7,122,9606,"['APOA1', 'APOE', 'APP', 'PSEN1', 'TREM2', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'APP', 'PSEN1', 'TREM2', 'APOC1', 'SNCA']",3.68e-05,0.0064,Regulation of small molecule metabolic process,C2
+Process,GO:0009896,8,178,9606,"['APOE', 'SORL1', 'APP', 'CLU', 'PSEN1', 'HTT', 'TREM2', 'SNCA']","['APOE', 'SORL1', 'APP', 'CLU', 'PSEN1', 'HTT', 'TREM2', 'SNCA']",4.87e-05,0.0081,Positive regulation of catabolic process,C2
+Process,GO:0030100,7,127,9606,"['APOA1', 'APOE', 'ABCA7', 'CLU', 'TREM2', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'ABCA7', 'CLU', 'TREM2', 'APOC1', 'SNCA']",4.8e-05,0.0081,Regulation of endocytosis,C2
+Process,GO:0001774,4,26,9606,"['APP', 'CLU', 'TREM2', 'SNCA']","['APP', 'CLU', 'TREM2', 'SNCA']",5.44e-05,0.0085,Microglial cell activation,C2
+Process,GO:0007611,7,132,9606,"['APOE', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'GRIN1', 'TREM2']","['APOE', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'GRIN1', 'TREM2']",6.18e-05,0.0094,Learning or memory,C2
+Process,GO:1901076,2,2,9606,"['ABCA7', 'TREM2']","['ABCA7', 'TREM2']",7.34e-05,0.0103,Positive regulation of engulfment of apoptotic cell,C2
+Process,GO:1905291,2,2,9606,"['HTT', 'TREM2']","['HTT', 'TREM2']",7.34e-05,0.0103,Positive regulation of CAMKK-AMPK signaling cascade,C2
+Process,GO:0007219,4,29,9606,"['ADAM10', 'APP', 'PSEN1', 'PSEN2']","['ADAM10', 'APP', 'PSEN1', 'PSEN2']",8.5e-05,0.0115,Notch signaling pathway,C2
+Process,GO:0051050,10,323,9606,"['APOA1', 'APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'HTT', 'GRIN1', 'TREM2', 'SNCA']","['APOA1', 'APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'HTT', 'GRIN1', 'TREM2', 'SNCA']",8.39e-05,0.0115,Positive regulation of transport,C2
+Process,GO:1902905,5,58,9606,"['APOA1', 'APOE', 'APP', 'CLU', 'PSEN1']","['APOA1', 'APOE', 'APP', 'CLU', 'PSEN1']",9.49e-05,0.0127,Positive regulation of supramolecular fiber organization,C2
+Process,GO:0043691,3,12,9606,"['APOA1', 'APOE', 'CLU']","['APOA1', 'APOE', 'CLU']",0.00012,0.0151,Reverse cholesterol transport,C2
+Component,GO:0099503,9,295,9606,"['APOA1', 'ADAM10', 'APP', 'CLU', 'A2M', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']","['APOA1', 'ADAM10', 'APP', 'CLU', 'A2M', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']",0.00029,0.0164,Secretory vesicle,C2
+Component,GO:0031091,4,39,9606,"['APP', 'CLU', 'A2M', 'SNCA']","['APP', 'CLU', 'A2M', 'SNCA']",0.00028,0.0164,Platelet alpha granule,C2
+Process,GO:0006509,3,13,9606,"['ADAM10', 'PSEN1', 'PSEN2']","['ADAM10', 'PSEN1', 'PSEN2']",0.00015,0.0179,Membrane protein ectodomain proteolysis,C2
+Process,GO:0030449,3,13,9606,"['CLU', 'A2M', 'TREM2']","['CLU', 'A2M', 'TREM2']",0.00015,0.0179,Regulation of complement activation,C2
+Process,GO:0034375,3,13,9606,"['APOA1', 'APOE', 'APOC1']","['APOA1', 'APOE', 'APOC1']",0.00015,0.0179,High-density lipoprotein particle remodeling,C2
+Process,GO:0048878,9,274,9606,"['APOA1', 'APOE', 'APP', 'PSEN1', 'PSEN2', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'APP', 'PSEN1', 'PSEN2', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']",0.00016,0.0182,Chemical homeostasis,C2
+Process,GO:0050877,9,278,9606,"['GRIN3B', 'APOE', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'GRIN1', 'TREM2', 'SNCA']","['GRIN3B', 'APOE', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'GRIN1', 'TREM2', 'SNCA']",0.00018,0.0199,Nervous system process,C2
+Component,GO:0005788,5,77,9606,"['APOA1', 'APOE', 'ADAM10', 'APP', 'CLU']","['APOA1', 'APOE', 'ADAM10', 'APP', 'CLU']",0.00037,0.02,Endoplasmic reticulum lumen,C2
+Component,GO:0012505,14,794,9606,"['APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'A2M', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'A2M', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'APOC1', 'SNCA']",0.00039,0.02,Endomembrane system,C2
+Process,GO:0050807,6,107,9606,"['APOE', 'ADAM10', 'APP', 'PSEN1', 'TREM2', 'SNCA']","['APOE', 'ADAM10', 'APP', 'PSEN1', 'TREM2', 'SNCA']",0.00018,0.0201,Regulation of synapse organization,C2
+Component,GO:0019866,5,79,9606,"['APP', 'CLU', 'PSEN1', 'PSEN2', 'SNCA']","['APP', 'CLU', 'PSEN1', 'PSEN2', 'SNCA']",0.00042,0.0202,Organelle inner membrane,C2
+Process,GO:0048168,4,36,9606,"['APOE', 'APP', 'GRIN1', 'SNCA']","['APOE', 'APP', 'GRIN1', 'SNCA']",0.0002,0.0214,Regulation of neuronal synaptic plasticity,C2
+Process,GO:1902904,4,36,9606,"['APOE', 'CLU', 'TREM2', 'SNCA']","['APOE', 'CLU', 'TREM2', 'SNCA']",0.0002,0.0214,Negative regulation of supramolecular fiber organization,C2
+Process,GO:0051248,7,160,9606,"['APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'TREM2', 'SNCA']","['APOE', 'SORL1', 'ABCA7', 'CLU', 'PSEN1', 'TREM2', 'SNCA']",0.00021,0.0216,Negative regulation of protein metabolic process,C2
+Process,GO:0140249,2,3,9606,"['ADAM10', 'PSEN1']","['ADAM10', 'PSEN1']",0.00022,0.0216,Protein catabolic process at postsynapse,C2
+Process,GO:0034381,3,15,9606,"['APOA1', 'APOE', 'APOC1']","['APOA1', 'APOE', 'APOC1']",0.00024,0.0231,Plasma lipoprotein particle clearance,C2
+Process,GO:0048143,3,15,9606,"['APP', 'PSEN1', 'TREM2']","['APP', 'PSEN1', 'TREM2']",0.00024,0.0231,Astrocyte activation,C2
+Process,GO:0048167,6,113,9606,"['GRIN3B', 'APOE', 'APP', 'PSEN1', 'GRIN1', 'SNCA']","['GRIN3B', 'APOE', 'APP', 'PSEN1', 'GRIN1', 'SNCA']",0.00025,0.0232,Regulation of synaptic plasticity,C2
+WikiPathways,WP2059,7,144,9606,"['APOE', 'ADAM10', 'APP', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']","['APOE', 'ADAM10', 'APP', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']",0.00011,0.0237,Alzheimer 39 s disease and miRNA effects,C2
+WikiPathways,WP5124,7,144,9606,"['APOE', 'ADAM10', 'APP', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']","['APOE', 'ADAM10', 'APP', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']",0.00011,0.0237,Alzheimer 39 s disease,C2
+WikiPathways,WP5120,3,10,9606,"['APP', 'PSEN1', 'PSEN2']","['APP', 'PSEN1', 'PSEN2']",6.57e-05,0.0237,Inclusion body myositis,C2
+WikiPathways,WP3845,3,10,9606,"['ADAM10', 'PSEN1', 'PSEN2']","['ADAM10', 'PSEN1', 'PSEN2']",6.57e-05,0.0237,Canonical and non canonical Notch signaling,C2
+Component,GO:0031901,4,47,9606,"['SORL1', 'ABCA7', 'APP', 'PSEN1']","['SORL1', 'ABCA7', 'APP', 'PSEN1']",0.00058,0.0241,Early endosome membrane,C2
+Component,GO:0005635,5,84,9606,"['SORL1', 'APP', 'PSEN1', 'PSEN2', 'SNCA']","['SORL1', 'APP', 'PSEN1', 'PSEN2', 'SNCA']",0.00056,0.0241,Nuclear envelope,C2
+Process,GO:0065003,8,225,9606,"['APOA1', 'APOE', 'ADAM10', 'ABCA7', 'CLU', 'GRIN1', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'ADAM10', 'ABCA7', 'CLU', 'GRIN1', 'APOC1', 'SNCA']",0.00027,0.0243,Protein-containing complex assembly,C2
+Process,GO:1904646,4,39,9606,"['APP', 'PSEN1', 'GRIN1', 'TREM2']","['APP', 'PSEN1', 'GRIN1', 'TREM2']",0.00028,0.0251,Cellular response to amyloid-beta,C2
+Component,GO:0072562,4,49,9606,"['APOA1', 'APOE', 'CLU', 'A2M']","['APOA1', 'APOE', 'CLU', 'A2M']",0.00068,0.0271,Blood microparticle,C2
+Component,GO:0005640,2,5,9606,"['PSEN1', 'SNCA']","['PSEN1', 'SNCA']",0.00072,0.0276,Nuclear outer membrane,C2
+Process,GO:0045732,5,75,9606,"['APOE', 'SORL1', 'CLU', 'PSEN1', 'TREM2']","['APOE', 'SORL1', 'CLU', 'PSEN1', 'TREM2']",0.00033,0.0291,Positive regulation of protein catabolic process,C2
+RCTM,HSA-9013700,3,9,9606,"['ADAM10', 'PSEN1', 'PSEN2']","['ADAM10', 'PSEN1', 'PSEN2']",4.62e-05,0.0293,NOTCH4 Activation and Transmission of Signal to the Nucleus,C2
+Process,GO:0031333,4,41,9606,"['SORL1', 'CLU', 'TREM2', 'SNCA']","['SORL1', 'CLU', 'TREM2', 'SNCA']",0.00034,0.0299,Negative regulation of protein-containing complex assembly,C2
+Process,GO:0042176,6,121,9606,"['APOE', 'SORL1', 'CLU', 'PSEN1', 'TREM2', 'SNCA']","['APOE', 'SORL1', 'CLU', 'PSEN1', 'TREM2', 'SNCA']",0.00036,0.031,Regulation of protein catabolic process,C2
+Process,GO:0010959,6,121,9606,"['GRIN3B', 'HTT', 'PSEN2', 'GRIN1', 'TREM2', 'SNCA']","['GRIN3B', 'HTT', 'PSEN2', 'GRIN1', 'TREM2', 'SNCA']",0.00036,0.031,Regulation of metal ion transport,C2
+Process,GO:0034382,2,4,9606,"['APOE', 'APOC1']","['APOE', 'APOC1']",0.00044,0.0335,Chylomicron remnant clearance,C2
+Process,GO:0010897,2,4,9606,"['SORL1', 'APOC1']","['SORL1', 'APOC1']",0.00044,0.0335,Negative regulation of triglyceride catabolic process,C2
+Process,GO:0070328,3,18,9606,"['APOA1', 'APOE', 'APOC1']","['APOA1', 'APOE', 'APOC1']",0.00043,0.0335,Triglyceride homeostasis,C2
+Process,GO:1902996,2,4,9606,"['SORL1', 'CLU']","['SORL1', 'CLU']",0.00044,0.0335,Regulation of neurofibrillary tangle assembly,C2
+Process,GO:0009894,9,311,9606,"['APOE', 'SORL1', 'APP', 'CLU', 'PSEN1', 'HTT', 'TREM2', 'APOC1', 'SNCA']","['APOE', 'SORL1', 'APP', 'CLU', 'PSEN1', 'HTT', 'TREM2', 'APOC1', 'SNCA']",0.00044,0.0335,Regulation of catabolic process,C2
+Process,GO:0002265,2,4,9606,"['APP', 'PSEN1']","['APP', 'PSEN1']",0.00044,0.0335,Astrocyte activation involved in immune response,C2
+Process,GO:0055074,5,79,9606,"['APOE', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']","['APOE', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']",0.00042,0.0335,Calcium ion homeostasis,C2
+Process,GO:0017038,2,4,9606,"['APOE', 'CLU']","['APOE', 'CLU']",0.00044,0.0335,Protein import,C2
+Process,GO:0034447,2,4,9606,"['APOE', 'APOC1']","['APOE', 'APOC1']",0.00044,0.0335,Very-low-density lipoprotein particle clearance,C2
+Process,GO:0051179,14,802,9606,"['GRIN3B', 'APOA1', 'APOE', 'SORL1', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']","['GRIN3B', 'APOA1', 'APOE', 'SORL1', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'PSEN2', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']",0.00045,0.0339,Localization,C2
+Process,GO:0050808,6,126,9606,"['APOE', 'ADAM10', 'APP', 'PSEN1', 'TREM2', 'SNCA']","['APOE', 'ADAM10', 'APP', 'PSEN1', 'TREM2', 'SNCA']",0.00046,0.0343,Synapse organization,C2
+Process,GO:0007610,8,243,9606,"['APOE', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'GRIN1', 'TREM2', 'SNCA']","['APOE', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'GRIN1', 'TREM2', 'SNCA']",0.00046,0.0345,Behavior,C2
+Process,GO:0006810,13,686,9606,"['GRIN3B', 'APOA1', 'APOE', 'SORL1', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']","['GRIN3B', 'APOA1', 'APOE', 'SORL1', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'GRIN1', 'TREM2', 'APOC1', 'SNCA']",0.00049,0.0356,Transport,C2
+Process,GO:0061024,7,183,9606,"['GRIN3B', 'APOA1', 'APOE', 'ABCA7', 'CLU', 'TREM2', 'SNCA']","['GRIN3B', 'APOA1', 'APOE', 'ABCA7', 'CLU', 'TREM2', 'SNCA']",0.0005,0.0361,Membrane organization,C2
+Component,GO:0043083,2,6,9606,"['APOE', 'GRIN1']","['APOE', 'GRIN1']",0.0011,0.038,Synaptic cleft,C2
+Component,GO:0034366,2,6,9606,"['APOA1', 'CLU']","['APOA1', 'CLU']",0.0011,0.038,Spherical high-density lipoprotein particle,C2
+Component,GO:0000139,5,98,9606,"['SORL1', 'ADAM10', 'ABCA7', 'PSEN1', 'PSEN2']","['SORL1', 'ADAM10', 'ABCA7', 'PSEN1', 'PSEN2']",0.0011,0.0388,Golgi membrane,C2
+Component,GO:0030425,7,212,9606,"['APOE', 'ADAM10', 'APP', 'CLU', 'PSEN1', 'HTT', 'GRIN1']","['APOE', 'ADAM10', 'APP', 'CLU', 'PSEN1', 'HTT', 'GRIN1']",0.0012,0.0404,Dendrite,C2
+Process,GO:0006638,3,20,9606,"['APOE', 'APOC1', 'SNCA']","['APOE', 'APOC1', 'SNCA']",0.00059,0.0404,Neutral lipid metabolic process,C2
+RCTM,HSA-9013507,3,14,9606,"['ADAM10', 'PSEN1', 'PSEN2']","['ADAM10', 'PSEN1', 'PSEN2']",0.00019,0.0411,NOTCH3 Activation and Transmission of Signal to the Nucleus,C2
+RCTM,HSA-8957275,4,33,9606,"['APOA1', 'APOE', 'ADAM10', 'APP']","['APOA1', 'APOE', 'ADAM10', 'APP']",0.00014,0.0411,Post-translational protein phosphorylation,C2
+RCTM,HSA-2122948,3,14,9606,"['ADAM10', 'PSEN1', 'PSEN2']","['ADAM10', 'PSEN1', 'PSEN2']",0.00019,0.0411,Activated NOTCH1 Transmits Signal to the Nucleus,C2
+RCTM,HSA-2979096,3,13,9606,"['ADAM10', 'PSEN1', 'PSEN2']","['ADAM10', 'PSEN1', 'PSEN2']",0.00015,0.0411,NOTCH2 Activation and Transmission of Signal to the Nucleus,C2
+RCTM,HSA-8964043,3,14,9606,"['APOA1', 'APOE', 'APOC1']","['APOA1', 'APOE', 'APOC1']",0.00019,0.0411,Plasma lipoprotein clearance,C2
+Process,GO:0098771,6,133,9606,"['APOE', 'APP', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']","['APOE', 'APP', 'PSEN1', 'PSEN2', 'GRIN1', 'SNCA']",0.00061,0.0415,Inorganic ion homeostasis,C2
+RCTM,HSA-1369062,2,3,9606,"['APOA1', 'ABCA7']","['APOA1', 'ABCA7']",0.00022,0.0416,ABC transporters in lipid homeostasis,C2
+Component,GO:0070765,2,7,9606,"['PSEN1', 'PSEN2']","['PSEN1', 'PSEN2']",0.0015,0.043,Gamma-secretase complex,C2
+Component,GO:0034362,2,7,9606,"['APOA1', 'APOE']","['APOA1', 'APOE']",0.0015,0.043,Low-density lipoprotein particle,C2
+Component,GO:0005641,2,7,9606,"['SORL1', 'APP']","['SORL1', 'APP']",0.0015,0.043,Nuclear envelope lumen,C2
+RCTM,HSA-2682334,4,38,9606,"['ADAM10', 'PSEN1', 'PSEN2', 'GRIN1']","['ADAM10', 'PSEN1', 'PSEN2', 'GRIN1']",0.00025,0.0435,EPH-Ephrin signaling,C2
+Component,GO:0030659,8,291,9606,"['APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'SNCA']","['APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'PSEN1', 'HTT', 'SNCA']",0.0016,0.0446,Cytoplasmic vesicle membrane,C2
+Process,GO:0042157,3,21,9606,"['APOA1', 'APOE', 'APOC1']","['APOA1', 'APOE', 'APOC1']",0.00069,0.0457,Lipoprotein metabolic process,C2
+Process,GO:0055088,4,49,9606,"['APOA1', 'APOE', 'TREM2', 'APOC1']","['APOA1', 'APOE', 'TREM2', 'APOC1']",0.00068,0.0457,Lipid homeostasis,C2
+Process,GO:0001921,2,5,9606,"['PSEN1', 'SNCA']","['PSEN1', 'SNCA']",0.00072,0.0462,Positive regulation of receptor recycling,C2
+Process,GO:0010642,2,5,9606,"['APOE', 'SNCA']","['APOE', 'SNCA']",0.00072,0.0462,Negative regulation of platelet-derived growth factor receptor signaling pathway,C2
+Process,GO:0060075,2,5,9606,"['PSEN1', 'TREM2']","['PSEN1', 'TREM2']",0.00072,0.0462,Regulation of resting membrane potential,C2
+Process,GO:0032680,5,89,9606,"['ADAM10', 'APP', 'CLU', 'PSEN1', 'TREM2']","['ADAM10', 'APP', 'CLU', 'PSEN1', 'TREM2']",0.00073,0.0465,Regulation of tumor necrosis factor production,C2
+RCTM,HSA-381426,4,40,9606,"['APOA1', 'APOE', 'ADAM10', 'APP']","['APOA1', 'APOE', 'ADAM10', 'APP']",0.00031,0.0488,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),C2
+Process,GO:0051128,12,606,9606,"['APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'TREM2', 'APOC1', 'SNCA']","['APOA1', 'APOE', 'SORL1', 'ADAM10', 'ABCA7', 'APP', 'CLU', 'PSEN1', 'HTT', 'TREM2', 'APOC1', 'SNCA']",0.00079,0.0491,Regulation of cellular component organization,C2
+Component,GO:0031093,3,30,9606,"['APP', 'CLU', 'A2M']","['APP', 'CLU', 'A2M']",0.002,0.0494,Platelet alpha granule lumen,C2
+Component,GO:0017146,2,8,9606,"['GRIN3B', 'GRIN1']","['GRIN3B', 'GRIN1']",0.002,0.0494,NMDA selective glutamate receptor complex,C2
+Component,GO:0097038,2,8,9606,"['ADAM10', 'CLU']","['ADAM10', 'CLU']",0.002,0.0494,Perinuclear endoplasmic reticulum,C2
+WikiPathways,WP4324,8,11,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']",5.29e-19,4.61e-16,Mitochondrial complex I assembly model OXPHOS system,C3
+Component,GO:0045271,8,13,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']",4.13e-18,1.89e-15,Respiratory chain complex I,C3
+Function,GO:0008137,8,13,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']",4.13e-18,6.65e-15,NADH dehydrogenase (ubiquinone) activity,C3
+RCTM,HSA-6799198,8,13,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']",4.13e-18,7.83e-15,Complex I biogenesis,C3
+Component,GO:0098803,9,34,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",9.36e-17,2.86e-14,Respiratory chain complex,C3
+Process,GO:0006120,8,13,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']",4.13e-18,3.3e-14,"Mitochondrial electron transport, NADH to ubiquinone",C3
+Process,GO:0042775,9,30,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",2.55e-17,5.11e-14,Mitochondrial ATP synthesis coupled electron transport,C3
+Process,GO:0019646,9,29,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",1.79e-17,5.11e-14,Aerobic electron transport chain,C3
+WikiPathways,WP111,9,35,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",1.26e-16,5.48e-14,Electron transport chain OXPHOS system in mitochondria,C3
+RCTM,HSA-611105,9,33,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",6.88e-17,6.53e-14,Respiratory electron transport,C3
+KEGG,hsa00190,9,39,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",3.78e-16,1.26e-13,Oxidative phosphorylation,C3
+Process,GO:0042776,8,21,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']",6.5e-16,5.77e-13,Proton motive force-driven mitochondrial ATP synthesis,C3
+Process,GO:0032981,6,7,9606,"['NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2']","['NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2']",1.22e-14,5.72e-12,Mitochondrial respiratory chain complex I assembly,C3
+WikiPathways,WP623,7,17,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2']",5.58e-14,1.62e-11,Oxidative phosphorylation,C3
+Component,GO:0005743,9,70,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",1.16e-13,2.13e-11,Mitochondrial inner membrane,C3
+KEGG,hsa04714,9,73,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",1.73e-13,2.88e-11,Thermogenesis,C3
+KEGG,hsa05208,9,100,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",3.39e-12,3.45e-10,Chemical carcinogenesis - reactive oxygen species,C3
+KEGG,hsa05415,9,103,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",4.48e-12,3.45e-10,Diabetic cardiomyopathy,C3
+KEGG,hsa04723,8,57,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1']",5.18e-12,3.45e-10,Retrograde endocannabinoid signaling,C3
+Component,GO:1902495,9,104,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",4.9e-12,6.14e-10,Transmembrane transporter complex,C3
+KEGG,hsa05012,9,115,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",1.25e-11,6.96e-10,Parkinson disease,C3
+KEGG,hsa05016,9,120,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",1.87e-11,8.88e-10,Huntington disease,C3
+KEGG,hsa05020,9,124,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",2.53e-11,1.05e-09,Prion disease,C3
+KEGG,hsa05014,9,144,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",1.01e-10,3.75e-09,Amyotrophic lateral sclerosis,C3
+KEGG,hsa05010,9,182,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",8.81e-10,2.93e-08,Alzheimer disease,C3
+KEGG,hsa05022,9,231,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",7.86e-09,2.38e-07,Pathways of neurodegeneration - multiple diseases,C3
+RCTM,HSA-5419276,5,13,9606,"['MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2']","['MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2']",9.95e-10,4.72e-07,Mitochondrial translation termination,C3
+KEGG,hsa01100,9,257,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",2.09e-08,5.79e-07,Metabolic pathways,C3
+Component,GO:1902494,9,242,9606,"['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND4', 'MT-ND2', 'NDUFA1', 'COX7C']",1.2e-08,9.19e-07,Catalytic complex,C3
+RCTM,HSA-9837999,5,37,9606,"['NDUFA2', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND2']","['NDUFA2', 'MT-ND6', 'MT-ND1', 'MT-ND5', 'MT-ND2']",3.22e-07,8.73e-05,Mitochondrial protein degradation,C3
+Process,GO:0015990,2,3,9606,"['MT-ND5', 'MT-ND4']","['MT-ND5', 'MT-ND4']",6.59e-05,0.0088,Electron transport coupled proton transport,C3
+KEGG,hsa04932,4,83,9606,"['NDUFA2', 'NDUFS4', 'NDUFA1', 'COX7C']","['NDUFA2', 'NDUFS4', 'NDUFA1', 'COX7C']",0.00044,0.0112,Non-alcoholic fatty liver disease,C3
+Function,GO:0003954,2,4,9606,"['MT-ND1', 'MT-ND4']","['MT-ND1', 'MT-ND4']",0.00013,0.0151,NADH dehydrogenase activity,C3
+Component,GO:1904813,3,44,9606,"['CTSD', 'CTSB', 'CST3']","['CTSD', 'CTSB', 'CST3']",5.29e-05,0.0484,ficolin-1-rich granule lumen,C4
