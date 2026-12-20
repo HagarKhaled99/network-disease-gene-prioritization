@@ -1,0 +1,15 @@
+name,ot_id,doid,category,note,clinvar_pattern
+Alzheimer disease,MONDO_0004975,DOID:10652,neurodegenerative,in Bonomi 2026,alzheimer
+Parkinson disease,MONDO_0005180,DOID:14330,neurodegenerative,in Bonomi 2026,parkinson disease
+amyotrophic lateral sclerosis,MONDO_0004976,DOID:332,neurodegenerative,,amyotrophic lateral sclerosis
+autism spectrum disorder,MONDO_0005258,DOID:0060041,neurodevelopmental/psychiatric,,autism
+schizophrenia,MONDO_0005090,DOID:5419,neurodevelopmental/psychiatric,,schizophrenia
+dyslexia,MONDO_0005489,DOID:4428,neurodevelopmental/psychiatric,case study (data-poor),dyslexia
+rheumatoid arthritis,MONDO_0008383,DOID:7148,immune,in Bonomi 2026,rheumatoid arthritis
+Crohn disease,MONDO_0005011,DOID:8778,immune,,crohn|inflammatory bowel disease
+ulcerative colitis,MONDO_0005101,DOID:8577,immune,,ulcerative colitis|inflammatory bowel disease
+type 1 diabetes mellitus,MONDO_0005147,DOID:9744,immune,,"type 1 diabetes|diabetes mellitus,? insulin-dependent|IDDM"
+asthma,MONDO_0004979,DOID:2841,immune,,asthma
+type 2 diabetes mellitus,MONDO_0005148,DOID:9352,metabolic/cardiovascular,,type 2 diabetes|noninsulin-dependent
+coronary artery disorder,MONDO_0005010,DOID:3393,metabolic/cardiovascular,,coronary artery disease|coronary heart disease|myocardial infarction
+breast cancer,MONDO_0007254,DOID:1612,cancer,,breast

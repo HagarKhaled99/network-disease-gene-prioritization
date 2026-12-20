@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+data/cache/
+*.zip
+
+# not for a public repository
+docs/papers/
+docs/course/
+docs/Slide_Script_Team_Only.pdf
+# copies of files handed to members 2 and 3 (they push them from their own clone)
+team/*/files/
+# internal team documents (bylines not updated)
+docs/Team_Guide_Multi_Disease_Study.pdf
+
+# front-end packages (re-installed with npm install); the built web/frontend/dist IS committed
+web/frontend/node_modules/
+
+# phase-1 progress check shown to the TA (kept locally, not on GitHub)
+progress_check_TA/
