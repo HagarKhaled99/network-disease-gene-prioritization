@@ -1,0 +1,9 @@
+{
+  "note": "Data-richness measures did not predict performance (all Spearman p > 0.1, n = 14). The app therefore only flags diseases with too few verified genes (relaxed seeds) as LOW, never claims HIGH, and reports the benchmark's expected performance.",
+  "low_if_relaxed": true,
+  "expected_cv_auroc_rwr": 0.925,
+  "expected_gwas_auroc_rwr": 0.605,
+  "expected_gwas_auroc_immune": 0.656,
+  "expected_gwas_auroc_other": 0.577,
+  "immune_vs_other_mannwhitney_p": 0.001
+}
